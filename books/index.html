@@ -73,7 +73,7 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 18px;
       align-items: center;
     }
 
@@ -387,6 +387,7 @@
     /* TABLET */
 
     @media (max-width: 1100px) {
+
       .book-grid {
         grid-template-columns: 1fr;
       }
@@ -394,31 +395,13 @@
       .book-card-inner {
         grid-template-columns: 300px 1fr;
       }
+
     }
 
-    @media (max-width: 900px) {
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
+    /* TABLET NAVIGATION */
 
-      .masthead-logo img {
-        width: 210px;
-      }
+    @media (max-width: 1050px) {
 
-      .series-intro {
-        grid-template-columns: 1fr;
-      }
-
-      .series-intro img {
-        max-width: 420px;
-        margin: 0 auto;
-      }
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -439,6 +422,34 @@
       .nav-links.show {
         display: flex;
       }
+
+    }
+
+    @media (max-width: 900px) {
+
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
+
+      .masthead-logo img {
+        width: 210px;
+      }
+
+      .series-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .series-intro img {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 760px) {
 
       .page-masthead-inner {
         grid-template-columns: 1fr;
@@ -489,37 +500,55 @@
       .trailer-video {
         max-height: 76vh;
       }
+
     }
+
   </style>
 </head>
 
 <body>
 
   <header class="navbar">
+
     <div class="nav-inner">
 
-      <a class="brand" href="/">SINISTER BOOKS</a>
+      <a class="brand" href="/">
+        SINISTER BOOKS
+      </a>
 
       <button
         class="menu-button"
         type="button"
         onclick="toggleMenu()"
-        aria-label="Open navigation menu"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
       >
         ☰
       </button>
 
       <nav class="nav-links" id="navLinks">
+
         <a href="/">Home</a>
+
         <a href="/books/" class="active">Books</a>
+
         <a href="/snowblind/">Snowblind</a>
+
         <a href="/coming-soon/">Coming Soon</a>
+
         <a href="/authors/">Meet the Authors</a>
+
         <a href="/amazing-arya/">Amazing Arya</a>
+
         <a href="/readers/">Readers</a>
+
+        <a href="/signed-copies/">Signed Copies</a>
+
       </nav>
 
     </div>
+
   </header>
 
 
@@ -530,10 +559,12 @@
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
+
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
+
       </div>
 
       <div class="masthead-copy">
@@ -595,9 +626,11 @@
           </p>
 
           <div class="button-row">
+
             <a class="button primary" href="/snowblind/">
               Explore the Series
             </a>
+
           </div>
 
         </div>
@@ -607,15 +640,20 @@
 
       <div class="book-grid">
 
+        <!-- SNOWBLIND -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../Screenshot_20260820_111418_Gallery.jpg"
                 alt="Snowblind book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -633,6 +671,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0GVZR2H19"
@@ -645,23 +684,30 @@
                 <a class="button" href="/snowblind/">
                   Series Page &amp; Trailer
                 </a>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- ISOLATION -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../02-isolation-full-wrap-collector-edition.png"
                 alt="Isolation book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -679,6 +725,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0GWQVNM96"
@@ -695,23 +742,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- SCHISM -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../03-schism-full-wrap-collector-edition.png"
                 alt="Schism book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -729,6 +783,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0GYRP9768"
@@ -745,23 +800,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- HERESY -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../heresy-photorealistic-modern-truck-cover-v2.png"
                 alt="Heresy book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -779,6 +841,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H3P17PM2"
@@ -795,23 +858,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- ASCENSION PART ONE -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ascension-part-one-council-arrival-cover-v3.png"
                 alt="Ascension Part One book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -829,6 +899,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H3YWLP8Z"
@@ -845,23 +916,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- ASCENSION PART TWO -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ascension-part-two-town-attack-cover-v1.png"
                 alt="Ascension Part Two book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -879,6 +957,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H3ZN22TJ"
@@ -895,11 +974,13 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
       </div>
@@ -930,15 +1011,75 @@
 
       <div class="book-grid">
 
+        <!-- WELCOME, HOME -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
+              <img
+                class="book-cover"
+                src="../Screenshot_20260930_170852_Gallery.jpg"
+                alt="Welcome, HOME book cover"
+              />
+
+            </div>
+
+            <div class="book-info">
+
+              <div class="book-label">
+                Standalone Novel
+              </div>
+
+              <h3>Welcome, HOME</h3>
+
+              <p>
+                Elaine Thompson is a recently retired high school literature
+                teacher whose memories have begun to betray her.
+              </p>
+
+              <p>
+                Familiar rooms feel subtly wrong, ordinary moments refuse to
+                stay consistent, and the home she has lived in for decades
+                suddenly seems to know things she does not.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0HLJG9WYW"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- OPERATION: SILVER KITE -->
+
+        <article class="book-card">
+
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ChatGPT Image Aug 26, 2026, 05_01_45 PM.png"
                 alt="Operation Silver Kite book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -957,6 +1098,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0HGPDGKJM"
@@ -973,23 +1115,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- THE TIDES THAT BIND -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ChatGPT Image Jul 14, 2026, 08_31_21 PM.png"
                 alt="The Tides That Bind book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -1007,6 +1156,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0HF3ZMVNY"
@@ -1023,23 +1173,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- OLD MONEY -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../old-money-print-ad-v2.png"
                 alt="Old Money book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -1056,6 +1213,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H83RJL3N"
@@ -1072,23 +1230,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- GOODNIGHT, HOUSE -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ChatGPT Image Aug 13, 2026, 08_50_34 AM.png"
                 alt="Goodnight House book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -1106,6 +1271,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0HDTF86LG"
@@ -1122,23 +1288,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- ANIMAL HOURS -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../ChatGPT Image May 21, 2026, 01_18_32 PM.png"
                 alt="Animal Hours book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -1156,6 +1329,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H52JKMS9"
@@ -1172,23 +1346,30 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
 
+        <!-- BEFORE THE STREETLIGHTS -->
+
         <article class="book-card">
+
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
+
               <img
                 class="book-cover"
                 src="../5be5f4f6-4b3d-4faf-a401-2afe35c4f656.png"
                 alt="Before the Streetlights book cover"
               />
+
             </div>
 
             <div class="book-info">
@@ -1205,6 +1386,7 @@
               </p>
 
               <div class="button-row">
+
                 <a
                   class="button primary"
                   href="https://www.amazon.com/dp/B0H533NYC6"
@@ -1221,11 +1403,13 @@
                 >
                   Watch Trailer
                 </button>
+
               </div>
 
             </div>
 
           </div>
+
         </article>
 
       </div>
@@ -1234,6 +1418,8 @@
 
   </main>
 
+
+  <!-- TRAILER MODAL -->
 
   <div
     class="trailer-modal"
@@ -1283,25 +1469,39 @@
 
 
   <script>
+
     function toggleMenu() {
-      document.getElementById("navLinks").classList.toggle("show");
+
+      const nav = document.getElementById("navLinks");
+      const button = document.querySelector(".menu-button");
+      const isOpen = nav.classList.toggle("show");
+
+      button.setAttribute("aria-expanded", isOpen);
+
     }
 
+
     function openTrailer(source, title) {
+
       const modal = document.getElementById("trailerModal");
       const video = document.getElementById("trailerVideo");
       const heading = document.getElementById("trailerTitle");
 
       heading.textContent = title + " Trailer";
+
       video.src = source;
       video.load();
 
       modal.classList.add("show");
       modal.setAttribute("aria-hidden", "false");
+
       document.body.classList.add("modal-open");
+
     }
 
+
     function closeTrailer() {
+
       const modal = document.getElementById("trailerModal");
       const video = document.getElementById("trailerVideo");
 
@@ -1311,21 +1511,30 @@
 
       modal.classList.remove("show");
       modal.setAttribute("aria-hidden", "true");
+
       document.body.classList.remove("modal-open");
+
     }
 
+
     function modalBackgroundClose(event) {
+
       if (event.target.id === "trailerModal") {
         closeTrailer();
       }
+
     }
 
+
     document.addEventListener("keydown", function(event) {
+
       if (event.key === "Escape") {
         closeTrailer();
       }
+
     });
+
   </script>
 
 </body>
-</html>
+                </html>
