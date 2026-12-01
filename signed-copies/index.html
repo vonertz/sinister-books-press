@@ -1,1 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <title>Signed Copies | Sinister Books Press</title>
+
+  <meta
+    name="description"
+    content="Order personally autographed books directly from the authors of Sinister Books Press."
+  />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #080808;
+      color: #f2f2f2;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.97);
+      border-bottom: 1px solid #252525;
+    }
+
+    .nav-inner {
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #d9d9d9;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #ffffff;
+    }
+
+    .menu-button {
+      display: none;
+      background: transparent;
+      border: 1px solid #555;
+      color: white;
+      font-size: 1.45rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    /* MASTHEAD */
+
+    .page-masthead {
+      background: #ffffff;
+      color: #111111;
+      border-bottom: 1px solid #d7d7d7;
+    }
+
+    .page-masthead-inner {
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 28px 24px 34px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .masthead-logo img {
+      width: 260px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .masthead-copy h1 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.3rem, 5vw, 4rem);
+      line-height: 1.1;
+    }
+
+    .masthead-copy p {
+      margin: 0;
+      color: #444444;
+      font-size: 1.1rem;
+    }
+
+    /* MAIN */
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 52px 24px 90px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      line-height: 1.2;
+    }
+
+    h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+    }
+
+    p {
+      color: #c7c7c7;
+    }
+
+    .divider {
+      height: 1px;
+      background: #272727;
+      margin: 48px 0;
+    }
+
+    .card {
+      background: #101010;
+      border: 1px solid #272727;
+      border-radius: 10px;
+      padding: 36px;
+    }
+
+    .intro {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      color: #efefef;
+    }
+
+    /* PRICING */
+
+    .price-box {
+      background: #080808;
+      border: 1px solid #353535;
+      border-radius: 6px;
+      padding: 24px;
+      margin-top: 28px;
+    }
+
+    .price-box h3 {
+      margin: 0 0 10px;
+    }
+
+    .price-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .delivery {
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    /* BUTTONS */
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 1px solid #666666;
+      border-radius: 4px;
+      text-decoration: none;
+      color: #f2f2f2;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    .button.primary {
+      background: #efefef;
+      color: #090909;
+      border-color: #efefef;
+    }
+
+    .button:hover {
+      opacity: 0.85;
+    }
+
+    /* ORDER FORM */
+
+    .form-description {
+      margin-bottom: 26px;
+      color: #aaaaaa;
+    }
+
+    label {
+      display: block;
+      margin: 20px 0 8px;
+      color: #dddddd;
+      font-size: 0.95rem;
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      padding: 13px 14px;
+      background: #080808;
+      border: 1px solid #444444;
+      border-radius: 5px;
+      color: #ffffff;
+      font: inherit;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: 1px solid #aaaaaa;
+      border-color: #aaaaaa;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .form-note {
+      color: #aaaaaa;
+      font-size: 0.85rem;
+      margin-top: 6px;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .checkbox-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 5px;
+      flex-shrink: 0;
+      accent-color: #cccccc;
+    }
+
+    .checkbox-row label {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .submit-button {
+      display: inline-block;
+      background: #efefef;
+      color: #090909;
+      border: 1px solid #efefef;
+      border-radius: 5px;
+      padding: 14px 24px;
+      font: inherit;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+
+    .submit-button:hover {
+      opacity: 0.85;
+    }
+
+    /* PAYMENT OPTIONS */
+
+    .payment-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .payment-card {
+      background: #080808;
+      border: 1px solid #303030;
+      border-radius: 8px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .payment-card h3 {
+      margin: 0 0 12px;
+    }
+
+    .payment-card p {
+      font-size: 0.9rem;
+      color: #aaaaaa;
+    }
+
+    .paypal {
+      display: block;
+      background: #003087;
+      border-color: #003087;
+      color: #ffffff;
+      margin-top: 20px;
+    }
+
+    .venmo {
+      display: block;
+      background: #0074cc;
+      border-color: #0074cc;
+      color: #ffffff;
+      margin-top: 20px;
+    }
+
+    .payment-warning {
+      border-left: 3px solid #777777;
+      padding: 4px 18px;
+      margin: 24px 0;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid #252525;
+      padding: 30px 20px;
+      text-align: center;
+      color: #777777;
+      font-size: 0.85rem;
+      background: #050505;
+    }
+
+    /* TABLET NAVIGATION */
+
+    @media (max-width: 1050px) {
+
+      .menu-button {
+        display: block;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0 5px;
+        gap: 14px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 760px) {
+
+      .page-masthead-inner {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        text-align: center;
+        padding: 24px 20px 28px;
+      }
+
+      .masthead-logo img {
+        width: 210px;
+        margin: 0 auto;
+      }
+
+      .card {
+        padding: 24px;
+      }
+
+      .form-row,
+      .payment-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .price-box {
+        padding: 18px;
+      }
+
+      main {
+        padding: 36px 20px 60px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <div class="nav-inner">
+
+      <a class="brand" href="/">
+        SINISTER BOOKS
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        onclick="toggleMenu()"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+
+        <a href="/">
+          Home
+        </a>
+
+        <a href="/books/">
+          Books
+        </a>
+
+        <a href="/snowblind/">
+          Snowblind
+        </a>
+
+        <a href="/coming-soon/">
+          Coming Soon
+        </a>
+
+        <a href="/authors/">
+          Meet the Authors
+        </a>
+
+        <a href="/amazing-arya/">
+          Amazing Arya
+        </a>
+
+        <a href="/readers/">
+          Readers
+        </a>
+
+        <a href="/signed-copies/" class="active">
+          Signed Copies
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- PAGE MASTHEAD -->
+
+  <section class="page-masthead">
+
+    <div class="page-masthead-inner">
+
+      <div class="masthead-logo">
+
+        <img
+          src="../FB_IMG_1776374972363.jpg"
+          alt="Sinister Books"
+        />
+
+      </div>
+
+      <div class="masthead-copy">
+
+        <h1>
+          SIGNED COPIES
+        </h1>
+
+        <p>
+          Direct from the authors. Personally signed for you.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <main>
+
+    <!-- INTRODUCTION -->
+
+    <section class="card">
+
+      <h2>
+        Order Direct from the Authors
+      </h2>
+
+      <p class="intro">
+        There is something special about owning a book
+        signed by the person who wrote it.
+      </p>
+
+      <p>
+        Personally autographed copies of published
+        Sinister Books titles are available directly
+        from author Eric Erter.
+      </p>
+
+      <p>
+        Books from the Amazing Arya Adventures series
+        are signed by both Eric and Arya Erter.
+      </p>
+
+      <p>
+        Whether you are purchasing a book for yourself,
+        adding to your collection, or giving a gift
+        to someone special, complimentary personalization
+        is available upon request.
+      </p>
+
+
+      <div class="price-box">
+
+        <h3>
+          Pricing &amp; Delivery
+        </h3>
+
+        <p>
+          Signed copies are available at the current
+          Amazon retail price of the selected book,
+          plus $14.99 shipping and handling.
+        </p>
+
+        <p>
+          For orders containing multiple books,
+          please request a combined shipping quote.
+        </p>
+
+        <p>
+          There is no additional charge for autographs
+          or personalized inscriptions.
+        </p>
+
+        <p class="delivery">
+          Please allow 4–6 weeks for delivery.
+        </p>
+
+      </div>
+
+
+      <div class="button-row">
+
+        <a
+          class="button"
+          href="/books/"
+        >
+          Browse Sinister Books
+        </a>
+
+        <a
+          class="button"
+          href="/amazing-arya/"
+        >
+          Browse Amazing Arya
+        </a>
+
+      </div>
+
+    </section>
+
+
+
+    <div class="divider"></div>
+
+
+
+    <!-- ORDER REQUEST FORM -->
+
+    <section class="card" id="order-form">
+
+      <h2>
+        Request Your Signed Copies
+      </h2>
+
+      <p class="form-description">
+        Complete the form below to request your books.
+        We will contact you by email to confirm availability,
+        pricing, shipping, and your order total before payment.
+      </p>
+
+
+      <form
+        action="https://formspree.io/f/xaewvokd"
+        method="POST"
+      >
+
+        <input
+          type="hidden"
+          name="_subject"
+          value="Sinister Books — Signed Copy Order Request"
+        />
+
+        <input
+          type="hidden"
+          name="request_type"
+          value="Signed Copy Order"
+        />
+
+
+        <div class="form-row">
+
+          <div>
+
+            <label for="customer-name">
+              Full Name *
+            </label>
+
+            <input
+              id="customer-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+
+          </div>
+
+
+          <div>
+
+            <label for="customer-email">
+              Email Address *
+            </label>
+
+            <input
+              id="customer-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+        <label for="book-titles">
+          Book Titles and Quantities *
+        </label>
+
+        <textarea
+          id="book-titles"
+          name="book_titles_and_quantities"
+          placeholder="Example: Welcome, HOME — 1 paperback"
+          required
+        ></textarea>
+
+        <p class="form-note">
+          Please list each available book you would like
+          to order, along with its quantity and preferred
+          print edition.
+        </p>
+
+
+        <label for="personalization">
+          Personalization Requests
+        </label>
+
+        <textarea
+          id="personalization"
+          name="personalization"
+          placeholder="Example: Please sign the book to Sarah. An autograph only is also available."
+        ></textarea>
+
+        <p class="form-note">
+          Personalization is optional and complimentary.
+          Please double-check the spelling of all names.
+        </p>
+
+
+        <label for="shipping-name">
+          Shipping Recipient *
+        </label>
+
+        <input
+          id="shipping-name"
+          name="shipping_recipient"
+          type="text"
+          autocomplete="shipping name"
+          required
+        />
+
+
+        <label for="street-address">
+          Street Address *
+        </label>
+
+        <input
+          id="street-address"
+          name="street_address"
+          type="text"
+          autocomplete="shipping address-line1"
+          required
+        />
+
+
+        <label for="address-line-two">
+          Apartment, Suite, or Unit
+        </label>
+
+        <input
+          id="address-line-two"
+          name="address_line_two"
+          type="text"
+          autocomplete="shipping address-line2"
+        />
+
+
+        <div class="form-row">
+
+          <div>
+
+            <label for="city">
+              City *
+            </label>
+
+            <input
+              id="city"
+              name="city"
+              type="text"
+              autocomplete="shipping address-level2"
+              required
+            />
+
+          </div>
+
+
+          <div>
+
+            <label for="state">
+              State or Province *
+            </label>
+
+            <input
+              id="state"
+              name="state"
+              type="text"
+              autocomplete="shipping address-level1"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+        <div class="form-row">
+
+          <div>
+
+            <label for="postal-code">
+              ZIP or Postal Code *
+            </label>
+
+            <input
+              id="postal-code"
+              name="postal_code"
+              type="text"
+              autocomplete="shipping postal-code"
+              required
+            />
+
+          </div>
+
+
+          <div>
+
+            <label for="country">
+              Country *
+            </label>
+
+            <input
+              id="country"
+              name="country"
+              type="text"
+              autocomplete="shipping country-name"
+              value="United States"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+        <label for="payment-method">
+          Preferred Payment Method *
+        </label>
+
+        <select
+          id="payment-method"
+          name="preferred_payment_method"
+          required
+        >
+
+          <option value="">
+            Select a payment method
+          </option>
+
+          <option value="PayPal">
+            PayPal
+          </option>
+
+          <option value="Venmo">
+            Venmo
+          </option>
+
+        </select>
+
+
+        <label for="additional-notes">
+          Additional Notes
+        </label>
+
+        <textarea
+          id="additional-notes"
+          name="message"
+          placeholder="Any additional information about your order."
+        ></textarea>
+
+
+        <div class="checkbox-row">
+
+          <input
+            id="mailing-list"
+            name="mailing_list_opt_in"
+            type="checkbox"
+            value="Yes"
+          />
+
+          <label for="mailing-list">
+
+            Yes, I would like to receive occasional
+            communications from Sinister Books Press,
+            including upcoming releases, author news,
+            special promotions, and possible exclusive
+            or complimentary extras.
+
+            Participation is entirely optional,
+            and I may unsubscribe at any time.
+
+          </label>
+
+        </div>
+
+
+        <div class="checkbox-row">
+
+          <input
+            id="order-agreement"
+            name="order_terms_acknowledged"
+            type="checkbox"
+            value="Yes"
+            required
+          />
+
+          <label for="order-agreement">
+
+            I understand that this is an order request,
+            that my final total will be confirmed by email,
+            and that I should allow 4–6 weeks for delivery
+            after my order is confirmed and paid.
+
+          </label>
+
+        </div>
+
+
+        <button
+          class="submit-button"
+          type="submit"
+        >
+          Submit Order Request
+        </button>
+
+        <p class="form-note">
+          Your contact and shipping information will be
+          used to process your order. Promotional emails
+          are optional. Do not include credit card numbers
+          or other financial account information.
+        </p>
+
+      </form>
+
+    </section>
+
+
+
+    <div class="divider"></div>
+
+
+
+    <!-- PAYMENT OPTIONS -->
+
+    <section class="card" id="payment">
+
+      <h2>
+        Payment Options
+      </h2>
+
+      <p>
+        Signed-copy orders may be paid through
+        PayPal or Venmo.
+      </p>
+
+
+      <div class="payment-warning">
+
+        <p>
+          <strong>
+            Please do not submit payment until you
+            have received confirmation of your order
+            and final total.
+          </strong>
+        </p>
+
+        <p>
+          Use the applicable goods-and-services
+          payment option. Include your name and
+          confirmed order reference with your payment.
+        </p>
+
+      </div>
+
+
+      <div class="payment-grid">
+
+        <article class="payment-card">
+
+          <h3>
+            PayPal
+          </h3>
+
+          <p>
+            Submit payment through PayPal
+            after your order has been confirmed.
+          </p>
+
+          <a
+            class="button paypal"
+            href="https://www.paypal.me/EricErter"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pay with PayPal
+          </a>
+
+        </article>
+
+
+        <article class="payment-card">
+
+          <h3>
+            Venmo
+          </h3>
+
+          <p>
+            Submit payment through Venmo
+            after your order has been confirmed.
+          </p>
+
+          <a
+            class="button venmo"
+            href="https://venmo.com/code?user_id=3194097846190080292&amp;created=1796157081"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pay with Venmo
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+
+    <div class="divider"></div>
+
+
+
+    <!-- THANK YOU -->
+
+    <section style="text-align: center;">
+
+      <h2>
+        Thank You for Supporting Our Stories
+      </h2>
+
+      <p>
+        Every book ordered directly from the authors
+        means a great deal to us.
+      </p>
+
+      <p
+        style="
+          font-family: Georgia, 'Times New Roman', serif;
+          font-size: 1.3rem;
+        "
+      >
+        Eric &amp; Arya Erter
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    © 2026 Sinister Books Press
+  </footer>
+
+
+  <script>
+
+    function toggleMenu() {
+
+      const nav = document.getElementById("navLinks");
+
+      const button = document.querySelector(".menu-button");
+
+      const isOpen = nav.classList.toggle("show");
+
+      button.setAttribute("aria-expanded", isOpen);
+
+    }
+
+  </script>
+
+</body>
+</html>
