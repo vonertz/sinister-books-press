@@ -68,7 +68,7 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 18px;
       align-items: center;
     }
 
@@ -283,37 +283,6 @@
       font-size: 1.08rem !important;
     }
 
-    /* BUTTONS */
-
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .button {
-      display: inline-block;
-      text-decoration: none;
-      padding: 10px 16px;
-      border-radius: 4px;
-      border: 1px solid #666;
-      color: #f0f0f0;
-      font-size: 0.88rem;
-      transition: 0.2s ease;
-    }
-
-    .button.primary {
-      background: #efefef;
-      color: #090909;
-      border-color: #efefef;
-    }
-
-    .button:hover {
-      transform: translateY(-1px);
-      opacity: 0.9;
-    }
-
     /* FOOTER */
 
     footer {
@@ -325,9 +294,37 @@
       background: #050505;
     }
 
+    /* TABLET NAVIGATION */
+
+    @media (max-width: 1050px) {
+
+      .menu-button {
+        display: block;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0 5px;
+        gap: 14px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+    }
+
     /* TABLET */
 
     @media (max-width: 900px) {
+
       .page-masthead-inner {
         grid-template-columns: 220px 1fr;
         gap: 30px;
@@ -350,31 +347,12 @@
       .coming-info {
         padding: 32px;
       }
+
     }
 
     /* MOBILE */
 
     @media (max-width: 760px) {
-      .menu-button {
-        display: block;
-      }
-
-      .nav-inner {
-        flex-wrap: wrap;
-      }
-
-      .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 10px 0 5px;
-        gap: 14px;
-      }
-
-      .nav-links.show {
-        display: flex;
-      }
 
       .page-masthead-inner {
         grid-template-columns: 1fr;
@@ -406,7 +384,9 @@
       .coming-info {
         padding: 26px 24px 30px;
       }
+
     }
+
   </style>
 </head>
 
@@ -424,7 +404,9 @@
         class="menu-button"
         type="button"
         onclick="toggleMenu()"
-        aria-label="Open navigation menu"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
       >
         ☰
       </button>
@@ -459,6 +441,10 @@
           Readers
         </a>
 
+        <a href="/signed-copies/">
+          Signed Copies
+        </a>
+
       </nav>
 
     </div>
@@ -473,10 +459,12 @@
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
+
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
+
       </div>
 
       <div class="masthead-copy">
@@ -503,61 +491,7 @@
 
     <section>
 
-
-
       <div class="coming-list">
-
-        <!-- WELCOME, HOME -->
-
-        <article class="coming-card">
-
-          <div class="cover-area">
-
-            <img
-              src="../Screenshot_20260930_170852_Gallery.jpg"
-              alt="Welcome Home book cover"
-            />
-
-          </div>
-
-          <div class="coming-info">
-
-            <div class="status">
-              Coming Soon
-            </div>
-
-            <h3>
-              Welcome, HOME
-            </h3>
-
-            <p>
-              Elaine Thompson is a recently retired high school literature
-              teacher whose memories have begun to betray her.
-            </p>
-
-            <p>
-              Familiar rooms feel subtly wrong, ordinary moments refuse to
-              stay consistent, and the home she has lived in for decades
-              suddenly seems to know things she does not.
-            </p>
-
-            <div class="button-row">
-
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0HLJG9WYW"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
-
-            </div>
-
-          </div>
-
-        </article>
-
 
         <!-- HOME, SECURITY -->
 
@@ -572,10 +506,11 @@
 
           </div>
 
+
           <div class="coming-info">
 
             <div class="status">
-              Coming Soon
+              Coming December 18, 2026
             </div>
 
             <h3>
@@ -598,18 +533,52 @@
               there.
             </p>
 
-            <div class="button-row">
+          </div>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0HMQQC9PF"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+        </article>
+
+
+        <!-- CRAWLSPACE -->
+
+        <article class="coming-card">
+
+          <div class="cover-area">
+
+            <div class="cover-placeholder">
+
+              <div class="placeholder-title">
+                CRAWLSPACE
+              </div>
+
+              <div class="placeholder-note">
+                January 1, 2027
+              </div>
 
             </div>
+
+          </div>
+
+
+          <div class="coming-info">
+
+            <div class="status">
+              Coming January 1, 2027
+            </div>
+
+            <h3>
+              CRAWLSPACE
+            </h3>
+
+            <p>
+              A routine fiber installation sends an experienced technician into
+              the dark service space between two floors of an apartment building.
+            </p>
+
+            <p>
+              What he finds there turns an ordinary workday into a fight to find
+              a way out of a place never meant for people to enter in the first
+              place.
+            </p>
 
           </div>
 
@@ -640,6 +609,8 @@
       </div>
 
 
+      <!-- WHILE THE WORLD SLEEPS -->
+
       <article class="development-card">
 
         <div class="cover-area">
@@ -647,7 +618,7 @@
           <div class="cover-placeholder">
 
             <div class="placeholder-title">
-              CRAWLSPACE
+              While the World Sleeps
             </div>
 
             <div class="placeholder-note">
@@ -666,18 +637,24 @@
           </div>
 
           <h3>
-            CRAWLSPACE
+            While the World Sleeps
           </h3>
 
           <p>
-            A routine fiber installation sends an experienced technician into
-            the dark service space between two floors of an apartment building.
+            Jake Foley awakens to discover that the world around him
+            has seemingly stopped. Every person, every passing vehicle,
+            and every ordinary movement has become almost motionless.
           </p>
 
           <p>
-            What he finds there turns an ordinary workday into a fight to find
-            a way out of a place never meant for people to enter in the first
-            place.
+            But for Jake, time continues. What initially appears to be
+            an impossible gift gradually becomes a struggle against
+            isolation, loneliness, and the consequences of living in
+            a world moving at a different speed.
+          </p>
+
+          <p>
+            Tentative release date: March 1, 2027.
           </p>
 
         </div>
@@ -695,11 +672,19 @@
 
 
   <script>
+
     function toggleMenu() {
-      document
-        .getElementById("navLinks")
-        .classList.toggle("show");
+
+      const nav = document.getElementById("navLinks");
+
+      const button = document.querySelector(".menu-button");
+
+      const isOpen = nav.classList.toggle("show");
+
+      button.setAttribute("aria-expanded", isOpen);
+
     }
+
   </script>
 
 </body>
