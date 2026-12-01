@@ -68,7 +68,7 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 18px;
       align-items: center;
     }
 
@@ -321,6 +321,8 @@
       opacity: 0.9;
     }
 
+    /* FOOTER */
+
     footer {
       border-top: 1px solid #252525;
       padding: 30px 20px;
@@ -330,7 +332,37 @@
       background: #050505;
     }
 
+    /* TABLET NAVIGATION */
+
+    @media (max-width: 1050px) {
+
+      .menu-button {
+        display: block;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0 5px;
+        gap: 14px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+    }
+
+    /* TABLET */
+
     @media (max-width: 900px) {
+
       .page-masthead-inner {
         grid-template-columns: 220px 1fr;
         gap: 30px;
@@ -352,29 +384,12 @@
       .forms-grid {
         grid-template-columns: 1fr;
       }
+
     }
 
+    /* MOBILE */
+
     @media (max-width: 760px) {
-      .menu-button {
-        display: block;
-      }
-
-      .nav-inner {
-        flex-wrap: wrap;
-      }
-
-      .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 10px 0 5px;
-        gap: 14px;
-      }
-
-      .nav-links.show {
-        display: flex;
-      }
 
       .page-masthead-inner {
         grid-template-columns: 1fr;
@@ -410,7 +425,9 @@
       .form-card {
         padding: 24px;
       }
+
     }
+
   </style>
 </head>
 
@@ -463,6 +480,10 @@
           Readers
         </a>
 
+        <a href="/signed-copies/">
+          Signed Copies
+        </a>
+
       </nav>
 
     </div>
@@ -477,10 +498,12 @@
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
+
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
+
       </div>
 
       <div class="masthead-copy">
@@ -578,9 +601,11 @@
 
 
         <div class="appearance-note">
+
           Interested in an author visit, classroom discussion, speaking
           engagement, signing, or other appearance? Use the form below to get
           in touch.
+
         </div>
 
       </article>
@@ -611,6 +636,8 @@
 
       <div class="forms-grid">
 
+
+        <!-- ASK THE AUTHORS -->
 
         <div class="form-card">
 
@@ -672,6 +699,8 @@
 
         </div>
 
+
+        <!-- SPEAKING AND APPEARANCE INQUIRIES -->
 
         <div class="form-card">
 
@@ -758,11 +787,15 @@
 
 
   <script>
+
     function toggleMenu() {
+
       document
         .getElementById("navLinks")
         .classList.toggle("show");
+
     }
+
   </script>
 
 </body>
