@@ -18,6 +18,7 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 100px;
     }
 
     body {
@@ -68,7 +69,7 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 18px;
       align-items: center;
     }
 
@@ -245,6 +246,102 @@
       opacity: 0.9;
     }
 
+    /* UPCOMING RELEASES */
+
+    .upcoming-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .upcoming-card {
+      padding: 30px;
+      background: #101010;
+      border: 1px solid #252525;
+      border-radius: 10px;
+    }
+
+    .upcoming-card h3 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.7rem;
+    }
+
+    .upcoming-card p {
+      color: #aaa;
+      margin: 0 0 14px;
+    }
+
+    /* SIGNED COPIES */
+
+    .signed-card {
+      padding: 42px;
+      background: #101010;
+      border: 1px solid #353535;
+      border-radius: 10px;
+    }
+
+    .signed-card h3 {
+      margin: 26px 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+    }
+
+    .signed-card p,
+    .signed-card li {
+      color: #c7c7c7;
+    }
+
+    .signed-card li {
+      margin-bottom: 10px;
+    }
+
+    .signed-intro {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+    }
+
+    .order-price {
+      padding: 20px;
+      margin: 24px 0;
+      background: #080808;
+      border: 1px solid #353535;
+      border-radius: 6px;
+    }
+
+    .order-price strong {
+      color: #ffffff;
+    }
+
+    .payment-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .button.paypal {
+      background: #003087;
+      border-color: #003087;
+      color: #ffffff;
+      min-width: 145px;
+      text-align: center;
+    }
+
+    .button.venmo {
+      background: #008CFF;
+      border-color: #008CFF;
+      color: #ffffff;
+      min-width: 145px;
+      text-align: center;
+    }
+
+    .order-note {
+      font-size: 0.85rem;
+      color: #aaa;
+    }
+
     /* EXPLORE */
 
     .explore-grid {
@@ -290,28 +387,7 @@
 
     /* TABLET */
 
-    @media (max-width: 900px) {
-      .feature-card {
-        grid-template-columns: 1fr;
-      }
-
-      .feature-cover img {
-        max-width: 420px;
-        margin: 0 auto;
-      }
-
-      .feature-info {
-        padding: 32px;
-      }
-
-      .explore-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
+    @media (max-width: 1050px) {
       .menu-button {
         display: block;
       }
@@ -332,7 +408,31 @@
       .nav-links.show {
         display: flex;
       }
+    }
 
+    @media (max-width: 900px) {
+      .feature-card {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-cover img {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+      .feature-info {
+        padding: 32px;
+      }
+
+      .explore-grid,
+      .upcoming-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 760px) {
       .home-masthead-inner {
         padding: 24px 20px 28px;
       }
@@ -349,7 +449,8 @@
         max-width: 360px;
       }
 
-      .feature-info {
+      .feature-info,
+      .signed-card {
         padding: 28px 24px 30px;
       }
     }
@@ -370,7 +471,9 @@
         class="menu-button"
         type="button"
         onclick="toggleMenu()"
-        aria-label="Open navigation menu"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
       >
         ☰
       </button>
@@ -403,6 +506,10 @@
 
         <a href="/readers/">
           Readers
+        </a>
+
+        <a href="#signed-copies" onclick="closeMenu()">
+          Signed Copies
         </a>
 
       </nav>
@@ -458,8 +565,8 @@
         <div class="feature-cover">
 
           <img
-            src="ChatGPT Image Aug 26, 2026, 05_01_45 PM.png"
-            alt="Operation Silver Kite book cover"
+            src="Screenshot_20260930_170852_Gallery.jpg"
+            alt="Welcome, HOME book cover"
           />
 
         </div>
@@ -468,34 +575,40 @@
         <div class="feature-info">
 
           <div class="eyebrow">
-            Available Now
+            Available Now — December 1, 2026
           </div>
 
           <h2>
-            Operation: Silver Kite
+            Welcome, HOME
           </h2>
 
           <p>
-            In 1962, rising tensions between Thailand and neighboring Laos
-            drew increasing attention from the United States.
+            Elaine Thompson is a recently retired high school literature
+            teacher whose memories have begun to betray her.
           </p>
 
           <p>
-            When a routine helicopter mission ends in disaster, the survivors
-            must make their way through unforgiving jungle terrain while
-            confronting an increasingly difficult question: what are you
-            willing to sacrifice in the name of fidelity?
+            Familiar rooms feel subtly wrong, ordinary moments refuse to stay
+            consistent, and the home she has lived in for decades suddenly
+            seems to know things she does not.
           </p>
 
           <div class="button-row">
 
             <a
               class="button primary"
-              href="https://www.amazon.com/dp/B0HGPDGKJM"
+              href="https://www.amazon.com/dp/B0HLJG9WYW"
               target="_blank"
               rel="noopener noreferrer"
             >
               View on Amazon
+            </a>
+
+            <a
+              class="button"
+              href="#signed-copies"
+            >
+              Order a Signed Copy
             </a>
 
             <a
@@ -539,8 +652,8 @@
         <div class="feature-cover">
 
           <img
-            src="Screenshot_20260930_170852_Gallery.jpg"
-            alt="Welcome Home book cover"
+            src="file_00000000655081f9b3180f8b093a9400.png"
+            alt="HOME, SECURITY book cover"
           />
 
         </div>
@@ -549,45 +662,235 @@
         <div class="feature-info">
 
           <div class="eyebrow">
-            Coming Soon
+            Coming December 18, 2026
           </div>
 
           <h2>
-            Welcome, HOME
+            HOME, SECURITY
           </h2>
 
           <p>
-            Elaine Thompson is a recently retired high school literature
-            teacher whose memories have begun to betray her.
+            The next release from author Eric Erter,
+            arriving December 18, 2026.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <div class="upcoming-grid">
+
+        <article class="upcoming-card">
+
+          <div class="eyebrow">
+            Coming Soon — January 1, 2027
+          </div>
+
+          <h3>
+            CRAWLSPACE
+          </h3>
+
+          <p>
+            A routine service call becomes a fight for survival
+            when a technician discovers a body beneath a building
+            and finds himself trapped with no way to call for help.
+          </p>
+
+        </article>
+
+
+        <article class="upcoming-card">
+
+          <div class="eyebrow">
+            In Development
+          </div>
+
+          <h3>
+            While the World Sleeps
+          </h3>
+
+          <p>
+            What happens when the rest of the world appears
+            to stand still, but time continues moving for you?
           </p>
 
           <p>
-            Familiar rooms feel subtly wrong, ordinary moments refuse to stay
-            consistent, and the home she has lived in for decades suddenly
-            seems to know things she does not.
+            Tentative release: March 1, 2027.
           </p>
 
-          <div class="button-row">
+        </article>
 
-            <a
-              class="button primary"
-              href="https://www.amazon.com/dp/B0HLJG9WYW"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View on Amazon
-            </a>
+      </div>
 
-            <a
-              class="button"
-              href="/coming-soon/"
-            >
-              More Coming Soon
-            </a>
+    </section>
 
-          </div>
+
+
+    <div class="divider"></div>
+
+
+
+    <!-- SIGNED COPIES -->
+
+    <section id="signed-copies">
+
+      <div class="section-heading">
+
+        <h2>Order Signed Copies</h2>
+
+        <p>
+          Direct from the authors. Personally signed for you.
+        </p>
+
+      </div>
+
+
+      <article class="signed-card">
+
+        <p class="signed-intro">
+          There is something special about owning a book
+          signed by the person who wrote it.
+        </p>
+
+        <p>
+          Readers can now order personally autographed copies
+          of available Sinister Books titles directly from
+          author Eric Erter.
+        </p>
+
+        <p>
+          Amazing Arya Adventures books may also be ordered
+          with signatures from both Eric and Arya Erter.
+        </p>
+
+        <p>
+          Whether you are purchasing a book for yourself,
+          adding to your collection, or giving a gift to
+          someone special, personalization is available
+          upon request.
+        </p>
+
+
+        <div class="order-price">
+
+          <strong>
+            Pricing
+          </strong>
+
+          <p>
+            Current retail price of the selected book
+            plus $14.99 shipping and handling for a
+            single-book order.
+          </p>
+
+          <p>
+            Orders containing multiple books will receive
+            an individual shipping and handling quote.
+          </p>
+
+          <strong>
+            Estimated delivery: 4–6 weeks after order
+            confirmation and payment.
+          </strong>
 
         </div>
+
+
+        <h3>
+          How to Order
+        </h3>
+
+        <ol>
+
+          <li>
+            Browse our available titles and select the
+            book or books you would like to purchase.
+          </li>
+
+          <li>
+            Contact us through the Readers page with
+            your requested titles, quantities, shipping
+            information, and any personalization requests.
+          </li>
+
+          <li>
+            Once your order and total price have been
+            confirmed, submit payment using PayPal or Venmo.
+          </li>
+
+          <li>
+            Your books will be personally signed and
+            prepared for shipment.
+          </li>
+
+        </ol>
+
+
+        <div class="button-row">
+
+          <a
+            class="button primary"
+            href="/readers/"
+          >
+            Request a Signed Copy
+          </a>
+
+          <a
+            class="button"
+            href="/books/"
+          >
+            Browse Available Books
+          </a>
+
+          <a
+            class="button"
+            href="/amazing-arya/"
+          >
+            Browse Amazing Arya Books
+          </a>
+
+        </div>
+
+
+        <h3>
+          Payment Options
+        </h3>
+
+        <p>
+          Please wait until your order and final total
+          have been confirmed before submitting payment.
+          Use the applicable goods-and-services payment option.
+        </p>
+
+
+        <div class="payment-buttons">
+
+          <a
+            class="button paypal"
+            href="https://www.paypal.me/EricErter"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pay with PayPal
+          </a>
+
+          <a
+            class="button venmo"
+            href="https://venmo.com/code?user_id=3194097846190080292&amp;created=1796157081"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pay with Venmo
+          </a>
+
+        </div>
+
+        <p class="order-note">
+          Please include your name and confirmed order
+          reference so that we can match your payment
+          to your order.
+        </p>
 
       </article>
 
@@ -699,9 +1002,20 @@
 
   <script>
     function toggleMenu() {
+      const nav = document.getElementById("navLinks");
+      const button = document.querySelector(".menu-button");
+      const isOpen = nav.classList.toggle("show");
+      button.setAttribute("aria-expanded", isOpen);
+    }
+
+    function closeMenu() {
       document
         .getElementById("navLinks")
-        .classList.toggle("show");
+        .classList.remove("show");
+
+      document
+        .querySelector(".menu-button")
+        .setAttribute("aria-expanded", "false");
     }
   </script>
 
