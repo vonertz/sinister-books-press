@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Readers | Sinister Books Press</title>
+  <title>Meet the Authors | Sinister Books Press</title>
 
   <meta
     name="description"
-    content="Connect with Sinister Books Press, ask the authors a question, and inquire about speaking engagements, classroom visits, appearances, and signings."
+    content="Meet Eric Erter and Arya Erter, authors published by Sinister Books Press."
   />
 
   <style>
@@ -48,13 +48,13 @@
     }
 
     .nav-inner {
-      max-width: 1250px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
     }
 
     .brand {
@@ -68,14 +68,15 @@
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
     }
 
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -94,7 +95,7 @@
       cursor: pointer;
     }
 
-    /* WHITE MASTHEAD */
+    /* MASTHEAD */
 
     .page-masthead {
       background: #ffffff;
@@ -142,186 +143,94 @@
       line-height: 1.6;
     }
 
-    .masthead-rule {
-      height: 1px;
-      background: #cfcfcf;
-      max-width: 1250px;
-      margin: 0 auto;
-    }
-
     /* MAIN */
 
     main {
-      max-width: 1100px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 52px 24px 90px;
+      padding: 54px 24px 90px;
     }
 
-    .section-heading {
-      margin-bottom: 30px;
-    }
-
-    .section-heading h2 {
-      margin: 0 0 8px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 5vw, 3rem);
-    }
-
-    .section-heading p {
-      margin: 0;
-      color: #aaa;
-      max-width: 760px;
-    }
-
-    .divider {
-      height: 1px;
-      background: #272727;
-      margin: 72px 0;
-    }
-
-    /* SPEAKING */
-
-    .appearance-card {
+    .author-card {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 42px;
+      align-items: start;
       background: #101010;
-      border: 1px solid #272727;
+      border: 1px solid #292929;
       border-radius: 10px;
       overflow: hidden;
     }
 
-    .appearance-main {
-      display: grid;
-      grid-template-columns: minmax(300px, 1.15fr) 1fr;
-      align-items: stretch;
+    .author-card + .author-card {
+      margin-top: 46px;
     }
 
-    .appearance-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      min-height: 420px;
-    }
-
-    .appearance-copy {
-      padding: 38px;
+    .author-photo {
+      background: #050505;
       display: flex;
-      flex-direction: column;
+      align-items: flex-start;
       justify-content: center;
     }
 
-    .appearance-label {
+    .author-photo img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .author-copy {
+      padding: 38px 40px 42px 0;
+    }
+
+    .author-role {
       margin-bottom: 8px;
-      color: #999;
       text-transform: uppercase;
       letter-spacing: 0.16em;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
+      color: #888;
     }
 
-    .appearance-copy h3 {
-      margin: 0 0 16px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.8rem, 4vw, 2.5rem);
-      line-height: 1.2;
-    }
-
-    .appearance-copy p {
+    .author-copy h2 {
       margin: 0 0 18px;
-      color: #c7c7c7;
-    }
-
-    .appearance-gallery {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1px;
-      background: #252525;
-      border-top: 1px solid #252525;
-    }
-
-    .appearance-gallery img {
-      width: 100%;
-      height: 300px;
-      object-fit: cover;
-      background: #050505;
-    }
-
-    .appearance-note {
-      padding: 18px 24px 22px;
-      color: #9f9f9f;
-      font-size: 0.9rem;
-      background: #0c0c0c;
-      border-top: 1px solid #222;
-    }
-
-    /* FORMS */
-
-    .forms-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 30px;
-    }
-
-    .form-card {
-      background: #101010;
-      border: 1px solid #272727;
-      border-radius: 10px;
-      padding: 30px;
-    }
-
-    .form-card h3 {
-      margin: 0 0 10px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.7rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.1;
     }
 
-    .form-card p {
-      margin-top: 0;
-      color: #aaa;
+    .author-copy p {
+      margin: 0 0 18px;
+      color: #c5c5c5;
     }
 
-    label {
-      display: block;
-      margin: 17px 0 7px;
-      color: #ddd;
-      font-size: 0.9rem;
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
     }
 
-    input,
-    textarea {
-      width: 100%;
-      padding: 12px 13px;
-      border: 1px solid #444;
-      border-radius: 5px;
-      background: #070707;
-      color: #fff;
-      font: inherit;
-    }
-
-    textarea {
-      min-height: 150px;
-      resize: vertical;
-    }
-
-    input:focus,
-    textarea:focus {
-      outline: 1px solid #888;
-      border-color: #888;
-    }
-
-    .submit-button {
-      margin-top: 18px;
-      padding: 11px 17px;
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
       border-radius: 4px;
-      border: 1px solid #efefef;
+      border: 1px solid #666;
+      color: #f2f2f2;
+      font-size: 0.9rem;
+      transition: 0.2s ease;
+    }
+
+    .button.primary {
       background: #efefef;
       color: #090909;
-      font: inherit;
-      cursor: pointer;
+      border-color: #efefef;
     }
 
-    .submit-button:hover {
+    .button:hover {
       opacity: 0.9;
+      transform: translateY(-1px);
     }
-
-    /* FOOTER */
 
     footer {
       border-top: 1px solid #252525;
@@ -332,10 +241,26 @@
       background: #050505;
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 900px) {
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
 
-    @media (max-width: 1050px) {
+      .masthead-logo img {
+        width: 210px;
+      }
 
+      .author-card {
+        grid-template-columns: 280px 1fr;
+      }
+
+      .author-copy {
+        padding: 32px 28px 34px 0;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -357,40 +282,6 @@
         display: flex;
       }
 
-    }
-
-    /* TABLET */
-
-    @media (max-width: 900px) {
-
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .appearance-main {
-        grid-template-columns: 1fr;
-      }
-
-      .appearance-photo img {
-        min-height: 0;
-        height: auto;
-      }
-
-      .forms-grid {
-        grid-template-columns: 1fr;
-      }
-
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
-
       .page-masthead-inner {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -410,24 +301,20 @@
         margin: 0 auto;
       }
 
-      .appearance-copy {
-        padding: 28px 24px;
-      }
-
-      .appearance-gallery {
+      .author-card {
         grid-template-columns: 1fr;
       }
 
-      .appearance-gallery img {
-        height: auto;
+      .author-photo img {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
       }
 
-      .form-card {
-        padding: 24px;
+      .author-copy {
+        padding: 28px 24px 32px;
       }
-
     }
-
   </style>
 </head>
 
@@ -452,37 +339,15 @@
 
       <nav class="nav-links" id="navLinks">
 
-        <a href="/">
-          Home
-        </a>
-
-        <a href="/books/">
-          Books
-        </a>
-
-        <a href="/snowblind/">
-          Snowblind
-        </a>
-
-        <a href="/coming-soon/">
-          Coming Soon
-        </a>
-
-        <a href="/authors/">
-          Meet the Authors
-        </a>
-
-        <a href="/amazing-arya/">
-          Amazing Arya
-        </a>
-
-        <a href="/readers/" class="active">
-          Readers
-        </a>
-
-        <a href="/signed-copies/">
-          Signed Copies
-        </a>
+        <a href="/">Home</a>
+        <a href="/books/">Books</a>
+        <a href="/snowblind/">SNOWBLIND Series</a>
+        <a href="/home-series/">HOME Series</a>
+        <a href="/coming-soon/">Coming Soon</a>
+        <a href="/authors/" class="active">Meet the Authors</a>
+        <a href="/amazing-arya/">Amazing Arya</a>
+        <a href="/readers/">Readers</a>
+        <a href="/signed-copies/">Signed Copies</a>
 
       </nav>
 
@@ -490,8 +355,6 @@
 
   </header>
 
-
-  <!-- WHITE MASTHEAD -->
 
   <section class="page-masthead">
 
@@ -508,275 +371,169 @@
 
       <div class="masthead-copy">
 
-        <h1>READERS</h1>
+        <h1>AUTHORS</h1>
 
         <p>
-          Connect with the authors, ask a question, or inquire about speaking
-          engagements, classroom visits, appearances, and signings.
+          Meet the writers behind Sinister Books and the Amazing Arya Adventures.
         </p>
 
       </div>
 
     </div>
 
-    <div class="masthead-rule"></div>
-
   </section>
 
 
   <main>
 
-    <!-- SPEAKING & APPEARANCES -->
+    <!-- ERIC ERTER -->
 
-    <section>
+    <article class="author-card">
 
-      <div class="section-heading">
+      <div class="author-photo">
 
-        <h2>Speaking &amp; Appearances</h2>
+        <img
+          src="../slimmer_portrait_download.png"
+          alt="Eric Erter"
+        />
+
+      </div>
+
+      <div class="author-copy">
+
+        <div class="author-role">
+          Author · Founder, Sinister Books
+        </div>
+
+        <h2>
+          Eric Erter
+        </h2>
 
         <p>
-          Conversations about writing, storytelling, creativity, publishing,
-          and the process of turning an idea into a finished book.
+          Eric Erter writes across horror, suspense, science fiction, and
+          literary drama, united by characters who feel genuine. He is drawn
+          to the quiet moments between the action—the conversations and private
+          fears that reveal who people are.
         </p>
-
-      </div>
-
-
-      <article class="appearance-card">
-
-        <div class="appearance-main">
-
-          <div class="appearance-photo">
-
-            <img
-              src="../texas-wesleyan-professor.jpg"
-              alt="Eric Erter with Dr. Elsa Anderson at Texas Wesleyan University"
-            />
-
-          </div>
-
-
-          <div class="appearance-copy">
-
-            <div class="appearance-label">
-              Texas Wesleyan University
-            </div>
-
-            <h3>
-              Speaking with Future Educators
-            </h3>
-
-            <p>
-              Thank you to Dr. Elsa Anderson and Panya Chaibulom of Texas
-              Wesleyan University’s School of Education for the opportunity to
-              speak with undergraduate education students about writing,
-              storytelling, creativity, and the process behind Sinister Books.
-            </p>
-
-            <p>
-              I’m grateful for the warm welcome, thoughtful questions, and the
-              chance to spend time with future educators discussing how stories
-              are developed, revised, illustrated, and ultimately brought into
-              the world.
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="appearance-gallery">
-
-          <img
-            src="../texas-wesleyan-speaking.jpg"
-            alt="Eric Erter speaking to students at Texas Wesleyan University"
-          />
-
-          <img
-            src="../texas-wesleyan-professor.jpg"
-            alt="Eric Erter and Dr. Elsa Anderson after the Texas Wesleyan University presentation"
-          />
-
-        </div>
-
-
-        <div class="appearance-note">
-
-          Interested in an author visit, classroom discussion, speaking
-          engagement, signing, or other appearance? Use the form below to get
-          in touch.
-
-        </div>
-
-      </article>
-
-    </section>
-
-
-
-    <div class="divider"></div>
-
-
-
-    <!-- CONTACT FORMS -->
-
-    <section>
-
-      <div class="section-heading">
-
-        <h2>Get in Touch</h2>
 
         <p>
-          Questions from readers are always welcome, and appearance inquiries
-          can be sent directly through the forms below.
+          Erter began writing in high school, where his poems and short stories
+          were published, and later studied creative writing in college. His
+          background includes comics, screenwriting, and film criticism. For
+          the past twenty years, he has worked in the telecommunications and
+          utility industry.
         </p>
 
-      </div>
+        <p>
+          His work includes the six-volume Snowblind Series,
+          <em>Before the Streetlights</em>, <em>Animal Hours</em>,
+          <em>The Tides That Bind</em>, <em>Old Money</em>,
+          <em>Goodnight, House</em>, <em>Operation: Silver Kite</em>,
+          <em>Welcome, HOME</em>, and <em>HOME, SECURITY</em>.
+          His life as a husband and father of three strongly influences his
+          writing.
+        </p>
 
+        <p>
+          Influenced by Stephen King, Neil Gaiman, Michael Connelly, films,
+          comics, and story-driven games, Erter founded Sinister Books for
+          stories that disturb without relying on gore. He lives with his
+          family in Arlington, Texas.
+        </p>
 
-      <div class="forms-grid">
+        <div class="button-row">
 
-
-        <!-- ASK THE AUTHORS -->
-
-        <div class="form-card">
-
-          <h3>Ask the Authors</h3>
-
-          <p>
-            Have a question about a book, character, story, or the writing
-            process? Send it here.
-          </p>
-
-          <form
-            action="https://formspree.io/f/xaewvokd"
-            method="POST"
+          <a
+            class="button primary"
+            href="/books/"
           >
+            Explore the Books
+          </a>
 
-            <label for="reader-name">
-              Name
-            </label>
+          <a
+            class="button"
+            href="https://www.goodreads.com/author/show/69626887.Eric_Erter"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Goodreads
+          </a>
 
-            <input
-              id="reader-name"
-              name="name"
-              type="text"
-              required
-            />
-
-
-            <label for="reader-email">
-              Email
-            </label>
-
-            <input
-              id="reader-email"
-              name="email"
-              type="email"
-              required
-            />
-
-
-            <label for="reader-question">
-              Question
-            </label>
-
-            <textarea
-              id="reader-question"
-              name="message"
-              required
-            ></textarea>
-
-
-            <button
-              class="submit-button"
-              type="submit"
-            >
-              Send Question
-            </button>
-
-          </form>
+          <a
+            class="button"
+            href="/readers/"
+          >
+            Ask the Author
+          </a>
 
         </div>
 
+      </div>
 
-        <!-- SPEAKING AND APPEARANCE INQUIRIES -->
-
-        <div class="form-card">
-
-          <h3>Speaking &amp; Appearances</h3>
-
-          <p>
-            For classroom visits, university talks, book signings, library
-            events, interviews, or other appearance inquiries.
-          </p>
-
-          <form
-            action="https://formspree.io/f/mppabdnv"
-            method="POST"
-          >
-
-            <label for="appearance-name">
-              Name
-            </label>
-
-            <input
-              id="appearance-name"
-              name="name"
-              type="text"
-              required
-            />
+    </article>
 
 
-            <label for="organization">
-              Organization
-            </label>
+    <!-- ERIC & ARYA -->
 
-            <input
-              id="organization"
-              name="organization"
-              type="text"
-            />
+    <article class="author-card">
 
+      <div class="author-photo">
 
-            <label for="appearance-email">
-              Email
-            </label>
-
-            <input
-              id="appearance-email"
-              name="email"
-              type="email"
-              required
-            />
-
-
-            <label for="appearance-message">
-              Tell us about the event
-            </label>
-
-            <textarea
-              id="appearance-message"
-              name="message"
-              required
-            ></textarea>
-
-
-            <button
-              class="submit-button"
-              type="submit"
-            >
-              Send Inquiry
-            </button>
-
-          </form>
-
-        </div>
-
+        <img
+          src="../20260418_163658.jpg"
+          alt="Eric and Arya Erter"
+        />
 
       </div>
 
-    </section>
+      <div class="author-copy">
+
+        <div class="author-role">
+          Authors · Amazing Arya Adventures
+        </div>
+
+        <h2>
+          Eric &amp; Arya Erter
+        </h2>
+
+        <p>
+          The Amazing Arya Adventures are created by father-and-daughter team
+          Eric and Arya Erter.
+        </p>
+
+        <p>
+          Inspired by Arya's interests, imagination, and curiosity, the series
+          sends its young heroine into forests, outer space, hockey rinks,
+          kitchens, history, Thailand, and wherever the next adventure leads.
+        </p>
+
+        <p>
+          Arya helps shape the stories and approves the illustrations, making
+          each book a collaboration between a parent and child with a shared
+          love of storytelling.
+        </p>
+
+        <div class="button-row">
+
+          <a
+            class="button primary"
+            href="/amazing-arya/"
+          >
+            Explore Amazing Arya
+          </a>
+
+          <a
+            class="button"
+            href="/signed-copies/"
+          >
+            Signed Copies
+          </a>
+
+        </div>
+
+      </div>
+
+    </article>
 
   </main>
 
@@ -787,15 +544,11 @@
 
 
   <script>
-
     function toggleMenu() {
-
       document
         .getElementById("navLinks")
         .classList.toggle("show");
-
     }
-
   </script>
 
 </body>
