@@ -53,13 +53,13 @@
     }
 
     .nav-inner {
-      max-width: 1250px;
+      max-width: 1300px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
     }
 
     .brand {
@@ -80,7 +80,8 @@
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -145,13 +146,6 @@
       color: #444;
       font-size: clamp(1rem, 1.7vw, 1.15rem);
       line-height: 1.6;
-    }
-
-    .masthead-rule {
-      height: 1px;
-      background: #cfcfcf;
-      max-width: 1250px;
-      margin: 0 auto;
     }
 
     /* MAIN */
@@ -384,10 +378,7 @@
       background: #050505;
     }
 
-    /* TABLET */
-
     @media (max-width: 1100px) {
-
       .book-grid {
         grid-template-columns: 1fr;
       }
@@ -395,13 +386,29 @@
       .book-card-inner {
         grid-template-columns: 300px 1fr;
       }
-
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 900px) {
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
 
-    @media (max-width: 1050px) {
+      .masthead-logo img {
+        width: 210px;
+      }
 
+      .series-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .series-intro img {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -422,34 +429,6 @@
       .nav-links.show {
         display: flex;
       }
-
-    }
-
-    @media (max-width: 900px) {
-
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .series-intro {
-        grid-template-columns: 1fr;
-      }
-
-      .series-intro img {
-        max-width: 420px;
-        margin: 0 auto;
-      }
-
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
 
       .page-masthead-inner {
         grid-template-columns: 1fr;
@@ -474,10 +453,6 @@
         grid-template-columns: 1fr;
       }
 
-      .book-cover-wrap {
-        padding-top: 0;
-      }
-
       .book-cover {
         width: 100%;
         max-width: 360px;
@@ -500,59 +475,40 @@
       .trailer-video {
         max-height: 76vh;
       }
-
     }
-
   </style>
 </head>
 
 <body>
 
   <header class="navbar">
-
     <div class="nav-inner">
 
-      <a class="brand" href="/">
-        SINISTER BOOKS
-      </a>
+      <a class="brand" href="/">SINISTER BOOKS</a>
 
       <button
         class="menu-button"
         type="button"
         onclick="toggleMenu()"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="navLinks"
+        aria-label="Open navigation menu"
       >
         ☰
       </button>
 
       <nav class="nav-links" id="navLinks">
-
         <a href="/">Home</a>
-
         <a href="/books/" class="active">Books</a>
-
         <a href="/snowblind/">Snowblind</a>
-
         <a href="/coming-soon/">Coming Soon</a>
-
         <a href="/authors/">Meet the Authors</a>
-
         <a href="/amazing-arya/">Amazing Arya</a>
-
         <a href="/readers/">Readers</a>
-
         <a href="/signed-copies/">Signed Copies</a>
-
       </nav>
 
     </div>
-
   </header>
 
-
-  <!-- WHITE MASTHEAD -->
 
   <section class="page-masthead">
 
@@ -580,8 +536,6 @@
       </div>
 
     </div>
-
-    <div class="masthead-rule"></div>
 
   </section>
 
@@ -627,7 +581,10 @@
 
           <div class="button-row">
 
-            <a class="button primary" href="/snowblind/">
+            <a
+              class="button primary"
+              href="/snowblind/"
+            >
               Explore the Series
             </a>
 
@@ -643,17 +600,14 @@
         <!-- SNOWBLIND -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../Screenshot_20260820_111418_Gallery.jpg"
                 alt="Snowblind book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -681,7 +635,17 @@
                   View on Amazon
                 </a>
 
-                <a class="button" href="/snowblind/">
+                <a
+                  class="button"
+                  href="/signed-copies/"
+                >
+                  Signed Copy
+                </a>
+
+                <a
+                  class="button"
+                  href="/snowblind/"
+                >
                   Series Page &amp; Trailer
                 </a>
 
@@ -690,24 +654,20 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- ISOLATION -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../02-isolation-full-wrap-collector-edition.png"
                 alt="Isolation book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -735,6 +695,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -748,24 +712,20 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- SCHISM -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../03-schism-full-wrap-collector-edition.png"
                 alt="Schism book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -793,6 +753,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -806,24 +770,20 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- HERESY -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../heresy-photorealistic-modern-truck-cover-v2.png"
                 alt="Heresy book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -851,6 +811,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -864,24 +828,20 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- ASCENSION PART ONE -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ascension-part-one-council-arrival-cover-v3.png"
                 alt="Ascension Part One book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -909,6 +869,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -922,24 +886,20 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- ASCENSION PART TWO -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ascension-part-two-town-attack-cover-v1.png"
                 alt="Ascension Part Two book cover"
               />
-
             </div>
 
             <div class="book-info">
@@ -967,6 +927,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -980,7 +944,6 @@
             </div>
 
           </div>
-
         </article>
 
       </div>
@@ -1011,10 +974,62 @@
 
       <div class="book-grid">
 
+        <!-- HOME, SECURITY -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+
+              <img
+                class="book-cover"
+                src="../file_00000000655081f9b3180f8b093a9400.png"
+                alt="HOME, SECURITY book cover"
+              />
+
+            </div>
+
+            <div class="book-info">
+
+              <div class="book-label">
+                Standalone Novel
+              </div>
+
+              <h3>HOME, SECURITY</h3>
+
+              <p>
+                A secluded modern home. A quiet lake. A family away for the
+                evening. What begins as a routine break-in becomes something
+                far more dangerous when the people inside discover that the
+                house was built to protect its occupants at any cost.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0HMQQC9PF"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
         <!-- WELCOME, HOME -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1022,7 +1037,7 @@
               <img
                 class="book-cover"
                 src="../Screenshot_20260930_170852_Gallery.jpg"
-                alt="Welcome, HOME book cover"
+                alt="Welcome Home book cover"
               />
 
             </div>
@@ -1037,13 +1052,10 @@
 
               <p>
                 Elaine Thompson is a recently retired high school literature
-                teacher whose memories have begun to betray her.
-              </p>
-
-              <p>
-                Familiar rooms feel subtly wrong, ordinary moments refuse to
-                stay consistent, and the home she has lived in for decades
-                suddenly seems to know things she does not.
+                teacher whose memories have begun to betray her. Familiar
+                rooms feel subtly wrong, ordinary moments refuse to stay
+                consistent, and the home she has lived in for decades suddenly
+                seems to know things she does not.
               </p>
 
               <div class="button-row">
@@ -1057,19 +1069,21 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
               </div>
 
             </div>
 
           </div>
-
         </article>
 
 
         <!-- OPERATION: SILVER KITE -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1108,6 +1122,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1121,14 +1139,12 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- THE TIDES THAT BIND -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1166,6 +1182,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1179,14 +1199,12 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- OLD MONEY -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1223,6 +1241,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1236,14 +1258,12 @@
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- GOODNIGHT, HOUSE -->
+        <!-- GOODNIGHT HOUSE -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1281,6 +1301,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1294,14 +1318,12 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- ANIMAL HOURS -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1339,6 +1361,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1352,14 +1378,12 @@
             </div>
 
           </div>
-
         </article>
 
 
         <!-- BEFORE THE STREETLIGHTS -->
 
         <article class="book-card">
-
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
@@ -1396,6 +1420,10 @@
                   View on Amazon
                 </a>
 
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
                 <button
                   class="button"
                   type="button"
@@ -1409,7 +1437,6 @@
             </div>
 
           </div>
-
         </article>
 
       </div>
@@ -1418,8 +1445,6 @@
 
   </main>
 
-
-  <!-- TRAILER MODAL -->
 
   <div
     class="trailer-modal"
@@ -1469,26 +1494,18 @@
 
 
   <script>
-
     function toggleMenu() {
-
-      const nav = document.getElementById("navLinks");
-      const button = document.querySelector(".menu-button");
-      const isOpen = nav.classList.toggle("show");
-
-      button.setAttribute("aria-expanded", isOpen);
-
+      document
+        .getElementById("navLinks")
+        .classList.toggle("show");
     }
 
-
     function openTrailer(source, title) {
-
       const modal = document.getElementById("trailerModal");
       const video = document.getElementById("trailerVideo");
       const heading = document.getElementById("trailerTitle");
 
       heading.textContent = title + " Trailer";
-
       video.src = source;
       video.load();
 
@@ -1496,12 +1513,9 @@
       modal.setAttribute("aria-hidden", "false");
 
       document.body.classList.add("modal-open");
-
     }
 
-
     function closeTrailer() {
-
       const modal = document.getElementById("trailerModal");
       const video = document.getElementById("trailerVideo");
 
@@ -1513,28 +1527,20 @@
       modal.setAttribute("aria-hidden", "true");
 
       document.body.classList.remove("modal-open");
-
     }
 
-
     function modalBackgroundClose(event) {
-
       if (event.target.id === "trailerModal") {
         closeTrailer();
       }
-
     }
 
-
     document.addEventListener("keydown", function(event) {
-
       if (event.key === "Escape") {
         closeTrailer();
       }
-
     });
-
   </script>
 
 </body>
-                </html>
+</html>
