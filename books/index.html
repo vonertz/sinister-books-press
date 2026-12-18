@@ -42,8 +42,6 @@
       display: block;
     }
 
-    /* NAVIGATION */
-
     .navbar {
       position: sticky;
       top: 0;
@@ -53,7 +51,7 @@
     }
 
     .nav-inner {
-      max-width: 1300px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
@@ -73,14 +71,14 @@
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
     }
 
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       white-space: nowrap;
     }
 
@@ -99,8 +97,6 @@
       border-radius: 4px;
       cursor: pointer;
     }
-
-    /* WHITE MASTHEAD */
 
     .page-masthead {
       background: #ffffff;
@@ -148,8 +144,6 @@
       line-height: 1.6;
     }
 
-    /* MAIN */
-
     main {
       max-width: 1280px;
       margin: 0 auto;
@@ -178,8 +172,6 @@
       margin: 72px 0;
     }
 
-    /* SNOWBLIND INTRO */
-
     .series-intro {
       display: grid;
       grid-template-columns: minmax(280px, 380px) 1fr;
@@ -207,8 +199,6 @@
       color: #c7c7c7;
       margin-top: 0;
     }
-
-    /* BOOK GRID */
 
     .book-grid {
       display: grid;
@@ -271,8 +261,6 @@
       font-size: 0.98rem;
     }
 
-    /* BUTTONS */
-
     .button-row {
       display: flex;
       flex-wrap: wrap;
@@ -305,8 +293,6 @@
       opacity: 0.9;
     }
 
-    /* TRAILER MODAL */
-
     .trailer-modal {
       display: none;
       position: fixed;
@@ -337,7 +323,6 @@
       margin: 0 44px 14px 0;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.35rem;
-      line-height: 1.25;
     }
 
     .trailer-video {
@@ -362,12 +347,6 @@
       line-height: 1;
       cursor: pointer;
     }
-
-    .trailer-close:hover {
-      background: #222;
-    }
-
-    /* FOOTER */
 
     footer {
       border-top: 1px solid #252525;
@@ -466,15 +445,6 @@
       .trailer-modal {
         padding: 12px;
       }
-
-      .trailer-dialog {
-        width: min(94vw, 440px);
-        padding: 14px;
-      }
-
-      .trailer-video {
-        max-height: 76vh;
-      }
     }
   </style>
 </head>
@@ -498,7 +468,8 @@
       <nav class="nav-links" id="navLinks">
         <a href="/">Home</a>
         <a href="/books/" class="active">Books</a>
-        <a href="/snowblind/">Snowblind</a>
+        <a href="/snowblind/">SNOWBLIND Series</a>
+        <a href="/home-series/">HOME Series</a>
         <a href="/coming-soon/">Coming Soon</a>
         <a href="/authors/">Meet the Authors</a>
         <a href="/amazing-arya/">Amazing Arya</a>
@@ -511,20 +482,16 @@
 
 
   <section class="page-masthead">
-
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
-
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
-
       </div>
 
       <div class="masthead-copy">
-
         <h1>BOOKS</h1>
 
         <p>
@@ -532,29 +499,22 @@
           intelligence, and the strange places people find themselves when the
           world stops behaving the way it should.
         </p>
-
       </div>
 
     </div>
-
   </section>
 
 
   <main>
 
-    <!-- SNOWBLIND SERIES -->
-
     <section>
 
       <div class="section-heading">
-
         <h2>The Snowblind Series</h2>
-
         <p>
           Six novels following a story that begins in the mountains and grows
           into something far larger.
         </p>
-
       </div>
 
 
@@ -566,7 +526,6 @@
         />
 
         <div>
-
           <h3>Enter the Snowblind Saga</h3>
 
           <p>
@@ -580,24 +539,16 @@
           </p>
 
           <div class="button-row">
-
-            <a
-              class="button primary"
-              href="/snowblind/"
-            >
+            <a class="button primary" href="/snowblind/">
               Explore the Series
             </a>
-
           </div>
-
         </div>
 
       </div>
 
 
       <div class="book-grid">
-
-        <!-- SNOWBLIND -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -611,7 +562,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book One
               </div>
@@ -635,29 +585,20 @@
                   View on Amazon
                 </a>
 
-                <a
-                  class="button"
-                  href="/signed-copies/"
-                >
+                <a class="button" href="/signed-copies/">
                   Signed Copy
                 </a>
 
-                <a
-                  class="button"
-                  href="/snowblind/"
-                >
+                <a class="button" href="/snowblind/">
                   Series Page &amp; Trailer
                 </a>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
-
-        <!-- ISOLATION -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -671,7 +612,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book Two
               </div>
@@ -708,14 +648,11 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
-
-        <!-- SCHISM -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -729,7 +666,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book Three
               </div>
@@ -766,14 +702,11 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
-
-        <!-- HERESY -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -787,7 +720,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book Four
               </div>
@@ -824,14 +756,11 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
-
-        <!-- ASCENSION PART ONE -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -845,7 +774,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book Five
               </div>
@@ -882,14 +810,11 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
-
-        <!-- ASCENSION PART TWO -->
 
         <article class="book-card">
           <div class="book-card-inner">
@@ -903,7 +828,6 @@
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Snowblind Series · Book Six
               </div>
@@ -940,57 +864,45 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
       </div>
-
     </section>
 
 
     <div class="divider"></div>
 
 
-    <!-- STANDALONE FICTION -->
-
     <section>
 
       <div class="section-heading">
-
         <h2>Standalone Fiction</h2>
-
         <p>
           Complete stories spanning suspense, horror, literary drama, mystery,
           technology, memory, and the supernatural.
         </p>
-
       </div>
 
 
       <div class="book-grid">
 
-        <!-- HOME, SECURITY -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../file_00000000655081f9b3180f8b093a9400.png"
                 alt="HOME, SECURITY book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
-                Standalone Novel
+                HOME Series
               </div>
 
               <h3>HOME, SECURITY</h3>
@@ -1027,32 +939,26 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- WELCOME, HOME -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../Screenshot_20260930_170852_Gallery.jpg"
                 alt="Welcome, HOME book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
-                Standalone Novel
+                HOME Series
               </div>
 
               <h3>Welcome, HOME</h3>
@@ -1089,30 +995,24 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- OPERATION: SILVER KITE -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ChatGPT Image Aug 26, 2026, 05_01_45 PM.png"
                 alt="Operation Silver Kite book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Standalone Novel
               </div>
@@ -1158,30 +1058,24 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- THE TIDES THAT BIND -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ChatGPT Image Jul 14, 2026, 08_31_21 PM.png"
                 alt="The Tides That Bind book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Standalone Novel
               </div>
@@ -1218,30 +1112,24 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- OLD MONEY -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../old-money-print-ad-v2.png"
                 alt="Old Money book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Standalone Novel
               </div>
@@ -1277,32 +1165,26 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- GOODNIGHT, HOUSE -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ChatGPT Image Aug 13, 2026, 08_50_34 AM.png"
                 alt="Goodnight, House book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
-                Standalone Novel
+                HOME Series
               </div>
 
               <h3>Goodnight, House</h3>
@@ -1337,30 +1219,24 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- ANIMAL HOURS -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../ChatGPT Image May 21, 2026, 01_18_32 PM.png"
                 alt="Animal Hours book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Standalone Novel
               </div>
@@ -1397,30 +1273,24 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
 
-        <!-- BEFORE THE STREETLIGHTS -->
-
         <article class="book-card">
           <div class="book-card-inner">
 
             <div class="book-cover-wrap">
-
               <img
                 class="book-cover"
                 src="../5be5f4f6-4b3d-4faf-a401-2afe35c4f656.png"
                 alt="Before the Streetlights book cover"
               />
-
             </div>
 
             <div class="book-info">
-
               <div class="book-label">
                 Standalone Novel
               </div>
@@ -1456,20 +1326,16 @@
                 </button>
 
               </div>
-
             </div>
 
           </div>
         </article>
 
       </div>
-
     </section>
 
   </main>
 
-
-  <!-- TRAILER MODAL -->
 
   <div
     class="trailer-modal"
