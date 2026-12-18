@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Readers | Sinister Books Press</title>
+  <title>Amazing Arya Adventures | Sinister Books Press</title>
 
   <meta
     name="description"
-    content="Connect with Sinister Books, ask the authors a question, and learn about speaking appearances."
+    content="Explore the Amazing Arya Adventures, a children's adventure series by Eric and Arya Erter."
   />
 
   <style>
@@ -22,17 +22,22 @@
 
     body {
       margin: 0;
-      background: #080808;
-      color: #f2f2f2;
+      background: #f7f3ff;
+      color: #2c2040;
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
+    }
+
+    body.modal-open {
+      overflow: hidden;
     }
 
     a {
       color: inherit;
     }
 
-    img {
+    img,
+    video {
       max-width: 100%;
       display: block;
     }
@@ -43,8 +48,9 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(0, 0, 0, 0.97);
-      border-bottom: 1px solid #252525;
+      background: #050505;
+      border-bottom: 1px solid #292929;
+      color: #ffffff;
     }
 
     .nav-inner {
@@ -95,203 +101,174 @@
       cursor: pointer;
     }
 
-    /* MASTHEAD */
+    /* HERO */
 
-    .page-masthead {
-      background: #ffffff;
-      color: #111111;
-      border-bottom: 1px solid #d7d7d7;
+    .hero {
+      background:
+        linear-gradient(
+          145deg,
+          #fff8fd 0%,
+          #f2e9ff 45%,
+          #e5f3ff 100%
+        );
+      border-bottom: 1px solid #d8ccec;
     }
 
-    .page-masthead-inner {
-      max-width: 1250px;
+    .hero-inner {
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 26px 24px 24px;
-      display: grid;
-      grid-template-columns: 280px 1fr;
-      gap: 44px;
-      align-items: center;
+      padding: 38px 24px 42px;
+      text-align: center;
     }
 
-    .masthead-logo {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
+    .hero-logo {
+      width: 390px;
+      max-width: 88vw;
+      margin: 0 auto 18px;
     }
 
-    .masthead-logo img {
-      width: 260px;
-      max-width: 100%;
-      height: auto;
-      object-fit: contain;
-    }
-
-    .masthead-copy h1 {
-      margin: 0 0 10px;
+    .hero h1 {
+      margin: 0 0 12px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.5rem, 5vw, 4.4rem);
-      line-height: 1;
-      letter-spacing: 0.03em;
-      color: #111;
+      font-size: clamp(2.3rem, 6vw, 4rem);
+      color: #513178;
     }
 
-    .masthead-copy p {
+    .hero p {
+      margin: 0 auto;
       max-width: 760px;
-      margin: 0;
-      color: #444;
-      font-size: clamp(1rem, 1.7vw, 1.15rem);
-      line-height: 1.6;
+      color: #5e4e72;
+      font-size: clamp(1rem, 2vw, 1.2rem);
     }
 
     /* MAIN */
 
     main {
-      max-width: 1180px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 54px 24px 90px;
     }
 
     .section-heading {
-      margin-bottom: 28px;
+      text-align: center;
+      margin-bottom: 34px;
     }
 
     .section-heading h2 {
-      margin: 0 0 8px;
+      margin: 0 0 10px;
       font-family: Georgia, "Times New Roman", serif;
       font-size: clamp(2rem, 5vw, 3rem);
+      color: #513178;
     }
 
     .section-heading p {
-      margin: 0;
-      color: #aaa;
-      max-width: 800px;
+      margin: 0 auto;
+      max-width: 760px;
+      color: #6d607c;
     }
 
-    .divider {
-      height: 1px;
-      background: #272727;
-      margin: 72px 0;
+    /* TRAILER */
+
+    .trailer-wrap {
+      max-width: 540px;
+      margin: 0 auto 68px;
+      background: #ffffff;
+      padding: 18px;
+      border: 1px solid #d7c9ed;
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(88, 57, 120, 0.08);
     }
 
-    /* APPEARANCES */
-
-    .appearance-card {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px;
-      background: #101010;
-      border: 1px solid #292929;
-      border-radius: 10px;
-      padding: 28px;
-    }
-
-    .appearance-copy {
-      grid-column: 1 / -1;
-    }
-
-    .appearance-copy h3 {
-      margin: 0 0 12px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 2rem;
-    }
-
-    .appearance-copy p {
-      margin: 0 0 14px;
-      color: #c5c5c5;
-    }
-
-    .appearance-photo {
-      background: #050505;
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    .appearance-photo img {
+    .trailer-wrap video {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      max-height: 720px;
+      background: #000;
+      border-radius: 8px;
+      object-fit: contain;
     }
 
-    .caption {
-      margin-top: 10px;
-      color: #888;
-      font-size: 0.86rem;
-    }
+    /* BOOK GRID */
 
-    /* FORMS */
-
-    .forms-grid {
+    .book-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 30px;
     }
 
-    .form-card {
-      background: #101010;
-      border: 1px solid #292929;
-      border-radius: 10px;
-      padding: 30px;
+    .book-card {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      background: #ffffff;
+      border: 1px solid #d8caec;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(88, 57, 120, 0.07);
     }
 
-    .form-card h3 {
-      margin: 0 0 10px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.8rem;
+    .book-cover-wrap {
+      background: #f1eaff;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
     }
 
-    .form-card p {
-      margin: 0 0 20px;
-      color: #bdbdbd;
-    }
-
-    label {
-      display: block;
-      margin-bottom: 6px;
-      color: #ddd;
-      font-size: 0.9rem;
-    }
-
-    input,
-    textarea {
+    .book-cover {
       width: 100%;
-      padding: 11px 12px;
-      margin-bottom: 16px;
-      border: 1px solid #444;
-      border-radius: 4px;
-      background: #090909;
-      color: #f2f2f2;
-      font: inherit;
+      height: auto;
+      object-fit: contain;
     }
 
-    textarea {
-      min-height: 150px;
-      resize: vertical;
+    .book-copy {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
     }
 
-    input:focus,
-    textarea:focus {
-      outline: none;
-      border-color: #888;
+    .book-badge {
+      margin-bottom: 8px;
+      color: #8b68b3;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      font-weight: bold;
+    }
+
+    .book-copy h3 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      line-height: 1.15;
+      color: #41295e;
+    }
+
+    .book-copy p {
+      margin: 0 0 20px;
+      color: #6d6078;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
     }
 
     .button {
       display: inline-block;
       text-decoration: none;
-      padding: 10px 16px;
-      border-radius: 4px;
-      border: 1px solid #666;
+      padding: 10px 14px;
+      border-radius: 6px;
+      border: 1px solid #8e72ad;
+      color: #5d3a7d;
       background: transparent;
-      color: #f2f2f2;
-      font-family: inherit;
-      font-size: 0.9rem;
-      cursor: pointer;
+      font-size: 0.88rem;
       transition: 0.2s ease;
     }
 
     .button.primary {
-      background: #efefef;
-      color: #090909;
-      border-color: #efefef;
+      background: #65438b;
+      border-color: #65438b;
+      color: #ffffff;
     }
 
     .button:hover {
@@ -299,57 +276,63 @@
       transform: translateY(-1px);
     }
 
-    .signed-card {
-      margin-top: 30px;
-      background: #101010;
-      border: 1px solid #292929;
-      border-radius: 10px;
-      padding: 30px;
+    /* CLOSING */
+
+    .closing-section {
+      margin-top: 72px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
     }
 
-    .signed-card h3 {
-      margin: 0 0 10px;
+    .closing-card {
+      background: #ffffff;
+      border: 1px solid #d8caec;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 26px rgba(88, 57, 120, 0.07);
+    }
+
+    .closing-card h2 {
+      margin: 0 0 12px;
       font-family: Georgia, "Times New Roman", serif;
+      color: #513178;
       font-size: 1.8rem;
     }
 
-    .signed-card p {
-      margin: 0 0 18px;
-      color: #bdbdbd;
-      max-width: 760px;
+    .closing-card p {
+      margin: 0 0 16px;
+      color: #6d6078;
     }
+
+    /* FOOTER */
 
     footer {
-      border-top: 1px solid #252525;
-      padding: 30px 20px;
-      text-align: center;
-      color: #777;
-      font-size: 0.85rem;
       background: #050505;
+      color: #888;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.85rem;
     }
 
-    @media (max-width: 900px) {
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .forms-grid {
+    @media (max-width: 1000px) {
+      .book-grid {
         grid-template-columns: 1fr;
+      }
+
+      .book-card {
+        grid-template-columns: 280px 1fr;
       }
     }
 
     @media (max-width: 760px) {
-      .menu-button {
-        display: block;
-      }
-
       .nav-inner {
         flex-wrap: wrap;
+      }
+
+      .menu-button {
+        display: block;
+        margin-left: auto;
       }
 
       .nav-links {
@@ -357,40 +340,38 @@
         width: 100%;
         flex-direction: column;
         align-items: flex-start;
-        padding: 10px 0 5px;
+        padding: 12px 0 6px;
         gap: 14px;
       }
 
-      .nav-links.show {
+      .nav-links.open {
         display: flex;
       }
 
-      .page-masthead-inner {
+      .nav-links a {
+        width: 100%;
+        padding: 4px 0;
+      }
+
+      .hero-logo {
+        width: 310px;
+      }
+
+      .book-card {
         grid-template-columns: 1fr;
-        gap: 16px;
-        text-align: center;
-        padding: 24px 20px 26px;
       }
 
-      .masthead-logo {
-        justify-content: center;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .masthead-copy p {
+      .book-cover {
+        max-width: 360px;
         margin: 0 auto;
       }
 
-      .appearance-card {
-        grid-template-columns: 1fr;
-        padding: 22px;
+      .book-copy {
+        padding: 24px;
       }
 
-      .appearance-copy {
-        grid-column: auto;
+      .closing-section {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -408,9 +389,11 @@
 
       <button
         class="menu-button"
+        id="menuButton"
         type="button"
-        onclick="toggleMenu()"
         aria-label="Open navigation menu"
+        aria-controls="navLinks"
+        aria-expanded="false"
       >
         ☰
       </button>
@@ -423,8 +406,8 @@
         <a href="/home-series/">HOME Series</a>
         <a href="/coming-soon/">Coming Soon</a>
         <a href="/authors/">Meet the Authors</a>
-        <a href="/amazing-arya/">Amazing Arya</a>
-        <a href="/readers/" class="active">Readers</a>
+        <a href="/amazing-arya/" class="active">Amazing Arya</a>
+        <a href="/readers/">Readers</a>
         <a href="/signed-copies/">Signed Copies</a>
 
       </nav>
@@ -434,29 +417,23 @@
   </header>
 
 
-  <section class="page-masthead">
+  <section class="hero">
 
-    <div class="page-masthead-inner">
+    <div class="hero-inner">
 
-      <div class="masthead-logo">
+      <img
+        class="hero-logo"
+        src="../ChatGPT Image May 24, 2026, 08_21_13 PM.png"
+        alt="Amazing Arya Adventures"
+      />
 
-        <img
-          src="../FB_IMG_1776374972363.jpg"
-          alt="Sinister Books"
-        />
+      <h1>
+        Amazing Arya Adventures
+      </h1>
 
-      </div>
-
-      <div class="masthead-copy">
-
-        <h1>READERS</h1>
-
-        <p>
-          Connect with the authors, ask a question, and learn about speaking
-          appearances and events.
-        </p>
-
-      </div>
+      <p>
+        Big adventures for curious young readers.
+      </p>
 
     </div>
 
@@ -465,270 +442,428 @@
 
   <main>
 
-    <!-- SPEAKING & APPEARANCES -->
+    <!-- TRAILER -->
 
     <section>
 
       <div class="section-heading">
 
         <h2>
-          Speaking &amp; Appearances
+          Explore With Arya
         </h2>
 
         <p>
-          Eric Erter is available for conversations about writing, creativity,
-          storytelling, publishing, and the role new tools can play in the
-          creative process.
+          Imagination can lead anywhere—from magical forests and hockey rinks
+          to Thailand, Mars, history, and the kitchen.
         </p>
 
       </div>
 
 
-      <article class="appearance-card">
+      <div class="trailer-wrap">
 
-        <div class="appearance-copy">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          src="../Amazing_Arya_web-1.mp4"
+        >
+          Your browser does not support video playback.
+        </video>
 
-          <h3>
-            Texas Wesleyan University
-          </h3>
-
-          <p>
-            Eric spoke with undergraduate education students at Texas Wesleyan
-            University about writing, creativity, storytelling, and his path
-            from early creative work to publishing through Sinister Books.
-          </p>
-
-          <p>
-            The appearance was hosted through the School of Education with
-            Dr. Elsa Anderson and Panya Chaibulom.
-          </p>
-
-        </div>
-
-
-        <div>
-
-          <div class="appearance-photo">
-
-            <img
-              src="../texas-wesleyan-speaking.jpg"
-              alt="Eric Erter speaking with students at Texas Wesleyan University"
-            />
-
-          </div>
-
-          <div class="caption">
-            Speaking with undergraduate education students at Texas Wesleyan University.
-          </div>
-
-        </div>
-
-
-        <div>
-
-          <div class="appearance-photo">
-
-            <img
-              src="../texas-wesleyan-professor.jpg"
-              alt="Eric Erter at Texas Wesleyan University"
-            />
-
-          </div>
-
-          <div class="caption">
-            Eric Erter with Dr. Elsa Anderson at Texas Wesleyan University.
-          </div>
-
-        </div>
-
-      </article>
+      </div>
 
     </section>
 
 
-    <div class="divider"></div>
-
-
-    <!-- CONTACT FORMS -->
+    <!-- BOOKS -->
 
     <section>
 
       <div class="section-heading">
 
         <h2>
-          Connect With Sinister Books
+          The Adventures
         </h2>
 
         <p>
-          Have a question for the authors or want to discuss a speaking
-          appearance? Send a message below.
+          Six journeys inspired by imagination, curiosity, and real family experiences.
         </p>
 
       </div>
 
 
-      <div class="forms-grid">
+      <div class="book-grid">
 
-        <!-- ASK THE AUTHORS -->
+        <!-- MAGIC FOREST -->
 
-        <article class="form-card">
+        <article class="book-card">
 
-          <h3>
-            Ask the Authors
-          </h3>
+          <div class="book-cover-wrap">
 
-          <p>
-            Ask Eric or Arya about the books, writing, characters, stories,
-            or the creative process.
-          </p>
-
-          <form
-            action="https://formspree.io/f/xaewvokd"
-            method="POST"
-          >
-
-            <label for="reader-name">
-              Name
-            </label>
-
-            <input
-              id="reader-name"
-              type="text"
-              name="name"
-              required
+            <img
+              class="book-cover"
+              src="../file_00000000572c71f5958f1b4a15e6808e.png"
+              alt="Princess Arya's Magic Forest book cover"
             />
 
+          </div>
 
-            <label for="reader-email">
-              Email
-            </label>
+          <div class="book-copy">
 
-            <input
-              id="reader-email"
-              type="email"
-              name="email"
-              required
-            />
+            <div class="book-badge">
+              Available Now
+            </div>
 
+            <h3>
+              Princess Arya's Magic Forest
+            </h3>
 
-            <label for="reader-question">
-              Question
-            </label>
+            <p>
+              Arya steps into a magical forest filled with wonder, imagination,
+              and discoveries waiting just beyond the next tree.
+            </p>
 
-            <textarea
-              id="reader-question"
-              name="message"
-              required
-            ></textarea>
+            <div class="button-row">
 
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0HG5VSBF6"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
 
-            <button
-              class="button primary"
-              type="submit"
-            >
-              Send Question
-            </button>
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
 
-          </form>
+            </div>
+
+          </div>
 
         </article>
 
 
-        <!-- APPEARANCE REQUEST -->
+        <!-- THAILAND -->
 
-        <article class="form-card">
+        <article class="book-card">
 
-          <h3>
-            Speaking &amp; Appearance Requests
-          </h3>
+          <div class="book-cover-wrap">
 
-          <p>
-            For schools, classrooms, book groups, libraries, events, podcasts,
-            or other appearance inquiries.
-          </p>
-
-          <form
-            action="https://formspree.io/f/mppabdnv"
-            method="POST"
-          >
-
-            <label for="appearance-name">
-              Name
-            </label>
-
-            <input
-              id="appearance-name"
-              type="text"
-              name="name"
-              required
+            <img
+              class="book-cover"
+              src="../file_00000000b2dc71fd951a7d7e0437069f.png"
+              alt="Amazing Arya's Thailand Adventure book cover"
             />
 
+          </div>
 
-            <label for="appearance-email">
-              Email
-            </label>
+          <div class="book-copy">
 
-            <input
-              id="appearance-email"
-              type="email"
-              name="email"
-              required
+            <div class="book-badge">
+              Available Now
+            </div>
+
+            <h3>
+              Amazing Arya's Thailand Adventure
+            </h3>
+
+            <p>
+              Arya travels through Thailand, discovering its people, places,
+              food, traditions, and the excitement of seeing somewhere new.
+            </p>
+
+            <div class="button-row">
+
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0HG7L154W"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
+
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- MARS -->
+
+        <article class="book-card">
+
+          <div class="book-cover-wrap">
+
+            <img
+              class="book-cover"
+              src="../Screenshot_20260831_123524_Amazon Shopping.jpg"
+              alt="Amazing Arya's Mars Adventure book cover"
             />
 
+          </div>
 
-            <label for="appearance-organization">
-              Organization or Event
-            </label>
+          <div class="book-copy">
 
-            <input
-              id="appearance-organization"
-              type="text"
-              name="organization"
+            <div class="book-badge">
+              Available Now
+            </div>
+
+            <h3>
+              Amazing Arya's Mars Adventure
+            </h3>
+
+            <p>
+              Arya leaves Earth behind for an adventure across the red planet,
+              where curiosity is every bit as important as courage.
+            </p>
+
+            <div class="button-row">
+
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0HG5QPK78"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
+
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- HOCKEY -->
+
+        <article class="book-card">
+
+          <div class="book-cover-wrap">
+
+            <img
+              class="book-cover"
+              src="../Screenshot_20260526_195933_Amazon Shopping.jpg"
+              alt="Amazing Arya's Hockey Adventure book cover"
             />
 
+          </div>
 
-            <label for="appearance-message">
-              Tell us about the request
-            </label>
+          <div class="book-copy">
 
-            <textarea
-              id="appearance-message"
-              name="message"
-              required
-            ></textarea>
+            <div class="book-badge">
+              Available Now
+            </div>
+
+            <h3>
+              Amazing Arya's Hockey Adventure
+            </h3>
+
+            <p>
+              Arya takes to the ice for an adventure about hockey, practice,
+              confidence, teamwork, and learning something new.
+            </p>
+
+            <div class="button-row">
+
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0H2Z29Q5M"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
+
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
 
 
-            <button
-              class="button primary"
-              type="submit"
-            >
-              Send Request
-            </button>
+        <!-- TIME TRAVEL -->
 
-          </form>
+        <article class="book-card">
+
+          <div class="book-cover-wrap">
+
+            <img
+              class="book-cover"
+              src="../file_00000000e534820c94188b9647c5ba90.png"
+              alt="Amazing Arya's Time Travel Adventure book cover"
+            />
+
+          </div>
+
+          <div class="book-copy">
+
+            <div class="book-badge">
+              Available Now
+            </div>
+
+            <h3>
+              Amazing Arya's Time Travel Adventure
+            </h3>
+
+            <p>
+              Arya journeys through time, discovering that history feels very
+              different when you can step directly into it.
+            </p>
+
+            <div class="button-row">
+
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0HM2WY4XQ"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
+
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- CHEF -->
+
+        <article class="book-card">
+
+          <div class="book-cover-wrap">
+
+            <img
+              class="book-cover"
+              src="../file_00000000c6f8822fada0dad847161981.png"
+              alt="Amazing Arya's Chef Adventure book cover"
+            />
+
+          </div>
+
+          <div class="book-copy">
+
+            <div class="book-badge">
+              Available Now
+            </div>
+
+            <h3>
+              Amazing Arya's Chef Adventure
+            </h3>
+
+            <p>
+              Arya heads into the kitchen for an adventure filled with
+              creativity, learning, food, and the fun of making something
+              yourself.
+            </p>
+
+            <div class="button-row">
+
+              <a
+                class="button primary"
+                href="https://www.amazon.com/dp/B0HM41VH2R"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Amazon
+              </a>
+
+              <a
+                class="button"
+                href="/signed-copies/"
+              >
+                Signed Copy
+              </a>
+
+            </div>
+
+          </div>
 
         </article>
 
       </div>
 
+    </section>
 
-      <article class="signed-card">
 
-        <h3>
-          Looking for a Signed Copy?
-        </h3>
+    <section class="closing-section">
+
+      <article class="closing-card">
+
+        <h2>
+          Curiosity Leads Everywhere
+        </h2>
 
         <p>
-          Signed and personalized editions are available directly from
-          Sinister Books, including Amazing Arya Adventures signed by Eric
-          and Arya.
+          The Amazing Arya Adventures are built around the idea that children
+          can learn about the world simply by following the things that make
+          them curious.
         </p>
 
         <a
           class="button primary"
-          href="/signed-copies/"
+          href="/books/"
         >
-          Order a Signed Copy
+          Explore All Books
+        </a>
+
+      </article>
+
+
+      <article class="closing-card">
+
+        <h2>
+          Eric &amp; Arya Erter
+        </h2>
+
+        <p>
+          The series is created by father-and-daughter team Eric and Arya
+          Erter, with Arya helping shape the stories and approve the artwork.
+        </p>
+
+        <a
+          class="button primary"
+          href="/authors/"
+        >
+          Meet the Authors
         </a>
 
       </article>
@@ -744,11 +879,39 @@
 
 
   <script>
-    function toggleMenu() {
-      document
-        .getElementById("navLinks")
-        .classList.toggle("show");
-    }
+    document.addEventListener("DOMContentLoaded", function () {
+      const menuButton = document.getElementById("menuButton");
+      const navLinks = document.getElementById("navLinks");
+
+      if (menuButton && navLinks) {
+        menuButton.addEventListener("click", function () {
+          const isOpen = navLinks.classList.toggle("open");
+
+          menuButton.setAttribute(
+            "aria-expanded",
+            isOpen ? "true" : "false"
+          );
+
+          menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+          );
+        });
+
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (window.innerWidth <= 760) {
+              navLinks.classList.remove("open");
+              menuButton.setAttribute("aria-expanded", "false");
+              menuButton.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+              );
+            }
+          });
+        });
+      }
+    });
   </script>
 
 </body>
