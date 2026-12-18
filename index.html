@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Sinister Books Press — stories that stay with you after the lights go out."
+    content="Sinister Books Press publishes suspense, horror, science fiction, literary fiction, and the Amazing Arya Adventures."
   />
 
   <style>
@@ -28,11 +28,16 @@
       line-height: 1.6;
     }
 
+    body.modal-open {
+      overflow: hidden;
+    }
+
     a {
       color: inherit;
     }
 
-    img {
+    img,
+    video {
       max-width: 100%;
       display: block;
     }
@@ -48,13 +53,13 @@
     }
 
     .nav-inner {
-      max-width: 1250px;
+      max-width: 1300px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
     }
 
     .brand {
@@ -75,7 +80,8 @@
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -103,46 +109,47 @@
     }
 
     .home-masthead-inner {
-      max-width: 1250px;
+      max-width: 1100px;
       margin: 0 auto;
-      padding: 28px 24px 34px;
+      padding: 32px 24px 34px;
       text-align: center;
     }
 
     .home-logo {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .home-logo img {
       width: 260px;
-      max-width: 100%;
+      max-width: 80vw;
+      margin: 0 auto 12px;
       height: auto;
       object-fit: contain;
-      margin: 0 auto;
     }
 
-    .home-tagline {
-      margin: 18px auto 0;
-      max-width: 780px;
-      color: #333;
+    .tagline {
+      margin: 0;
+      color: #444;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.15rem, 2.4vw, 1.55rem);
-      line-height: 1.5;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-style: italic;
     }
 
     /* MAIN */
 
     main {
-      max-width: 1150px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 58px 24px 90px;
+      padding: 56px 24px 90px;
     }
 
     .section-heading {
       text-align: center;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
+    }
+
+    .section-heading .eyebrow {
+      margin-bottom: 8px;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.75rem;
     }
 
     .section-heading h2 {
@@ -152,85 +159,100 @@
     }
 
     .section-heading p {
-      max-width: 720px;
       margin: 0 auto;
+      max-width: 760px;
       color: #aaa;
     }
 
-    .divider {
-      height: 1px;
-      background: #272727;
-      margin: 76px 0;
-    }
+    /* FEATURED RELEASE */
 
-    /* FEATURE CARDS */
-
-    .feature-card {
+    .featured-card {
       display: grid;
-      grid-template-columns: minmax(280px, 370px) 1fr;
+      grid-template-columns: 360px 1fr;
+      gap: 42px;
       background: #101010;
-      border: 1px solid #272727;
+      border: 1px solid #292929;
       border-radius: 10px;
       overflow: hidden;
     }
 
-    .feature-cover {
+    .featured-cover {
       background: #050505;
       display: flex;
-      justify-content: center;
       align-items: flex-start;
+      justify-content: center;
     }
 
-    .feature-cover img {
+    .featured-cover img {
       width: 100%;
       height: auto;
       object-fit: contain;
     }
 
-    .feature-info {
-      padding: 42px;
+    .featured-copy {
+      padding: 42px 42px 46px 0;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
 
-    .eyebrow {
-      margin-bottom: 9px;
-      color: #999;
+    .featured-copy .eyebrow,
+    .coming-copy .eyebrow {
+      margin-bottom: 10px;
+      color: #888;
       text-transform: uppercase;
       letter-spacing: 0.17em;
       font-size: 0.75rem;
     }
 
-    .feature-info h2 {
-      margin: 0 0 16px;
+    .featured-copy h2,
+    .coming-copy h2 {
+      margin: 0 0 10px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.15;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.05;
     }
 
-    .feature-info p {
-      color: #c7c7c7;
-      margin-top: 0;
-      margin-bottom: 18px;
-      max-width: 700px;
+    .featured-copy p,
+    .coming-copy p {
+      margin: 0 0 18px;
+      color: #c6c6c6;
+      max-width: 720px;
     }
+
+    .release-status {
+      margin-bottom: 22px !important;
+      color: #ffffff !important;
+      font-weight: bold;
+    }
+
+    .book-tagline {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: #efefef !important;
+    }
+
+    /* BUTTONS */
 
     .button-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       margin-top: 8px;
     }
 
     .button {
       display: inline-block;
       text-decoration: none;
-      padding: 11px 17px;
+      padding: 10px 16px;
       border-radius: 4px;
       border: 1px solid #666;
-      color: #f0f0f0;
+      background: transparent;
+      color: #f2f2f2;
+      font-family: inherit;
       font-size: 0.9rem;
+      cursor: pointer;
       transition: 0.2s ease;
     }
 
@@ -241,11 +263,142 @@
     }
 
     .button:hover {
-      transform: translateY(-1px);
       opacity: 0.9;
+      transform: translateY(-1px);
     }
 
-    /* FOOTER */
+    .divider {
+      height: 1px;
+      background: #272727;
+      margin: 76px 0;
+    }
+
+    /* COMING SOON */
+
+    .coming-card {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 40px;
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .coming-cover {
+      background: #050505;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .coming-cover img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .coming-copy {
+      padding: 38px 38px 42px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* EXPLORE */
+
+    .explore-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .explore-card {
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      padding: 30px;
+      min-height: 250px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .explore-card h3 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+    }
+
+    .explore-card p {
+      margin: 0 0 22px;
+      color: #bdbdbd;
+    }
+
+    .explore-card .button-row {
+      margin-top: auto;
+    }
+
+    .goodreads-section {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    /* TRAILER MODAL */
+
+    .trailer-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 5000;
+      background: rgba(0, 0, 0, 0.92);
+      padding: 24px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trailer-modal.show {
+      display: flex;
+    }
+
+    .trailer-dialog {
+      position: relative;
+      width: min(92vw, 520px);
+      max-height: 92vh;
+      background: #0b0b0b;
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .trailer-dialog h2 {
+      margin: 0 44px 14px 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.35rem;
+    }
+
+    .trailer-video {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      background: #000;
+      border-radius: 6px;
+    }
+
+    .trailer-close {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border: 1px solid #555;
+      border-radius: 50%;
+      background: #111;
+      color: white;
+      font-size: 1.7rem;
+      line-height: 1;
+      cursor: pointer;
+    }
 
     footer {
       border-top: 1px solid #252525;
@@ -256,10 +409,29 @@
       background: #050505;
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 900px) {
+      .featured-card {
+        grid-template-columns: 300px 1fr;
+      }
 
-    @media (max-width: 1050px) {
+      .coming-card {
+        grid-template-columns: 280px 1fr;
+      }
 
+      .featured-copy {
+        padding: 34px 30px 38px 0;
+      }
+
+      .coming-copy {
+        padding: 32px 28px 34px 0;
+      }
+
+      .explore-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -281,51 +453,31 @@
         display: flex;
       }
 
-    }
+      .home-logo {
+        width: 210px;
+      }
 
-    /* TABLET */
-
-    @media (max-width: 900px) {
-
-      .feature-card {
+      .featured-card,
+      .coming-card {
         grid-template-columns: 1fr;
       }
 
-      .feature-cover img {
+      .featured-cover img,
+      .coming-cover img {
+        width: 100%;
         max-width: 420px;
         margin: 0 auto;
       }
 
-      .feature-info {
-        padding: 32px;
+      .featured-copy,
+      .coming-copy {
+        padding: 30px 24px 34px;
       }
 
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
-
-      .home-masthead-inner {
-        padding: 24px 20px 28px;
+      main {
+        padding-left: 18px;
+        padding-right: 18px;
       }
-
-      .home-logo img {
-        width: 210px;
-      }
-
-      .home-tagline {
-        margin-top: 14px;
-      }
-
-      .feature-cover img {
-        max-width: 360px;
-      }
-
-      .feature-info {
-        padding: 28px 24px 30px;
-      }
-
     }
   </style>
 </head>
@@ -344,46 +496,21 @@
         class="menu-button"
         type="button"
         onclick="toggleMenu()"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="navLinks"
+        aria-label="Open navigation menu"
       >
         ☰
       </button>
 
       <nav class="nav-links" id="navLinks">
 
-        <a href="/" class="active">
-          Home
-        </a>
-
-        <a href="/books/">
-          Books
-        </a>
-
-        <a href="/snowblind/">
-          Snowblind
-        </a>
-
-        <a href="/coming-soon/">
-          Coming Soon
-        </a>
-
-        <a href="/authors/">
-          Meet the Authors
-        </a>
-
-        <a href="/amazing-arya/">
-          Amazing Arya
-        </a>
-
-        <a href="/readers/">
-          Readers
-        </a>
-
-        <a href="/signed-copies/">
-          Signed Copies
-        </a>
+        <a href="/" class="active">Home</a>
+        <a href="/books/">Books</a>
+        <a href="/snowblind/">Snowblind</a>
+        <a href="/coming-soon/">Coming Soon</a>
+        <a href="/authors/">Meet the Authors</a>
+        <a href="/amazing-arya/">Amazing Arya</a>
+        <a href="/readers/">Readers</a>
+        <a href="/signed-copies/">Signed Copies</a>
 
       </nav>
 
@@ -392,22 +519,17 @@
   </header>
 
 
-  <!-- CENTERED HOME MASTHEAD -->
-
   <section class="home-masthead">
 
     <div class="home-masthead-inner">
 
-      <div class="home-logo">
+      <img
+        class="home-logo"
+        src="FB_IMG_1776374972363.jpg"
+        alt="Sinister Books"
+      />
 
-        <img
-          src="FB_IMG_1776374972363.jpg"
-          alt="Sinister Books"
-        />
-
-      </div>
-
-      <p class="home-tagline">
+      <p class="tagline">
         Stories that stay with you after the lights go out.
       </p>
 
@@ -424,98 +546,20 @@
 
       <div class="section-heading">
 
-        <h2>Featured Release</h2>
+        <div class="eyebrow">
+          Featured Release
+        </div>
 
-        <p>
-          The newest release from Sinister Books Press.
-        </p>
+        <h2>
+          Available Now
+        </h2>
 
       </div>
 
 
-      <article class="feature-card">
+      <div class="featured-card">
 
-        <div class="feature-cover">
-
-          <img
-            src="Screenshot_20260930_170852_Gallery.jpg"
-            alt="Welcome, HOME book cover"
-          />
-
-        </div>
-
-
-        <div class="feature-info">
-
-          <div class="eyebrow">
-            Available Now
-          </div>
-
-          <h2>
-            Welcome, HOME
-          </h2>
-
-          <p>
-            Elaine Thompson is a recently retired high school literature
-            teacher whose memories have begun to betray her.
-          </p>
-
-          <p>
-            Familiar rooms feel subtly wrong, ordinary moments refuse to stay
-            consistent, and the home she has lived in for decades suddenly
-            seems to know things she does not.
-          </p>
-
-          <div class="button-row">
-
-            <a
-              class="button primary"
-              href="https://www.amazon.com/dp/B0HLJG9WYW"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View on Amazon
-            </a>
-
-            <a
-              class="button"
-              href="/books/"
-            >
-              Explore All Books
-            </a>
-
-          </div>
-
-        </div>
-
-      </article>
-
-    </section>
-
-
-
-    <div class="divider"></div>
-
-
-
-    <!-- COMING SOON -->
-
-    <section>
-
-      <div class="section-heading">
-
-        <h2>Coming Soon</h2>
-
-        <p>
-          The next release from Sinister Books Press.
-        </p>
-
-      </div>
-
-
-      <article class="feature-card">
-
-        <div class="feature-cover">
+        <div class="featured-cover">
 
           <img
             src="file_00000000655081f9b3180f8b093a9400.png"
@@ -525,41 +569,313 @@
         </div>
 
 
-        <div class="feature-info">
+        <div class="featured-copy">
 
           <div class="eyebrow">
-            Coming December 18, 2026
+            New Release
           </div>
 
           <h2>
             HOME, SECURITY
           </h2>
 
-          <p>
-            A secluded modern home. A quiet lake.
-            A family away for the evening.
+          <p class="release-status">
+            Available Now
           </p>
 
           <p>
-            What begins as a routine break-in becomes
-            something far more dangerous when the people
-            inside realize the house was built to keep
-            threats out — and may be just as capable
-            of keeping them in.
+            A secluded modern home. A quiet lake. A family away for the
+            evening.
           </p>
 
           <p>
-            Some homes protect the people inside.
-            Others decide who belongs there.
+            What begins as a routine break-in becomes something far more
+            dangerous when the people inside realize the house was built to
+            keep threats out—and may be just as capable of keeping them in.
           </p>
+
+          <p class="book-tagline">
+            Some homes protect the people inside. Others decide who belongs
+            there.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="https://www.amazon.com/dp/B0HMQQC9PF"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on Amazon
+            </a>
+
+            <a
+              class="button"
+              href="/signed-copies/"
+            >
+              Signed Copy
+            </a>
+
+            <button
+              class="button"
+              type="button"
+              onclick="openTrailer('Home_Security_web.mp4', 'HOME, SECURITY')"
+            >
+              Watch Trailer
+            </button>
+
+          </div>
 
         </div>
 
-      </article>
+      </div>
+
+    </section>
+
+
+    <div class="divider"></div>
+
+
+    <!-- COMING SOON -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <div class="eyebrow">
+          Coming Soon
+        </div>
+
+        <h2>
+          Next From Sinister Books
+        </h2>
+
+      </div>
+
+
+      <div class="coming-card">
+
+        <div class="coming-cover">
+
+          <img
+            src="file_000000003ecc81f59be9363fcc69083a.png"
+            alt="CRAWLSPACE book cover"
+          />
+
+        </div>
+
+
+        <div class="coming-copy">
+
+          <div class="eyebrow">
+            January 1, 2027
+          </div>
+
+          <h2>
+            CRAWLSPACE
+          </h2>
+
+          <p>
+            A routine fiber installation sends an experienced technician into
+            the dark service space between two floors of an apartment building.
+          </p>
+
+          <p>
+            What he finds there turns an ordinary workday into a fight to find
+            a way out of a place never meant for people to enter in the first
+            place.
+          </p>
+
+          <p class="book-tagline">
+            Some jobs are dangerous long before you know you're trapped.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/coming-soon/"
+            >
+              Learn More
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <div class="divider"></div>
+
+
+    <!-- EXPLORE -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <h2>
+          Explore Sinister Books
+        </h2>
+
+        <p>
+          Discover the Snowblind saga, adventures for younger readers, and
+          more from the authors behind Sinister Books.
+        </p>
+
+      </div>
+
+
+      <div class="explore-grid">
+
+        <article class="explore-card">
+
+          <h3>
+            The Snowblind Series
+          </h3>
+
+          <p>
+            Explore the complete six-volume saga, reading order, trailers, and
+            collector hardcover editions.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/snowblind/"
+            >
+              Explore Snowblind
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <article class="explore-card">
+
+          <h3>
+            Amazing Arya Adventures
+          </h3>
+
+          <p>
+            Travel through forests, oceans, space, history, sports, and more
+            with Arya in a children's adventure series by Eric and Arya Erter.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/amazing-arya/"
+            >
+              Meet Amazing Arya
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <article class="explore-card">
+
+          <h3>
+            Readers
+          </h3>
+
+          <p>
+            Ask the authors a question, learn about speaking appearances, or
+            get in touch with Sinister Books.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/readers/"
+            >
+              Visit Readers
+            </a>
+
+            <a
+              class="button"
+              href="/signed-copies/"
+            >
+              Signed Copies
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <div class="goodreads-section">
+
+        <a
+          class="button"
+          href="https://www.goodreads.com/author/show/69626887.Eric_Erter"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Eric Erter on Goodreads
+        </a>
+
+      </div>
 
     </section>
 
   </main>
+
+
+  <!-- TRAILER MODAL -->
+
+  <div
+    class="trailer-modal"
+    id="trailerModal"
+    aria-hidden="true"
+    onclick="modalBackgroundClose(event)"
+  >
+
+    <div
+      class="trailer-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="trailerTitle"
+    >
+
+      <button
+        class="trailer-close"
+        type="button"
+        aria-label="Close trailer"
+        onclick="closeTrailer()"
+      >
+        ×
+      </button>
+
+      <h2 id="trailerTitle">
+        Trailer
+      </h2>
+
+      <video
+        class="trailer-video"
+        id="trailerVideo"
+        controls
+        playsinline
+        preload="metadata"
+      >
+        Your browser does not support video playback.
+      </video>
+
+    </div>
+
+  </div>
 
 
   <footer>
@@ -569,11 +885,51 @@
 
   <script>
     function toggleMenu() {
-      const nav = document.getElementById("navLinks");
-      const button = document.querySelector(".menu-button");
-      const isOpen = nav.classList.toggle("show");
-      button.setAttribute("aria-expanded", isOpen);
+      document
+        .getElementById("navLinks")
+        .classList.toggle("show");
     }
+
+    function openTrailer(source, title) {
+      const modal = document.getElementById("trailerModal");
+      const video = document.getElementById("trailerVideo");
+      const heading = document.getElementById("trailerTitle");
+
+      heading.textContent = title + " Trailer";
+      video.src = source;
+      video.load();
+
+      modal.classList.add("show");
+      modal.setAttribute("aria-hidden", "false");
+
+      document.body.classList.add("modal-open");
+    }
+
+    function closeTrailer() {
+      const modal = document.getElementById("trailerModal");
+      const video = document.getElementById("trailerVideo");
+
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+
+      modal.classList.remove("show");
+      modal.setAttribute("aria-hidden", "true");
+
+      document.body.classList.remove("modal-open");
+    }
+
+    function modalBackgroundClose(event) {
+      if (event.target.id === "trailerModal") {
+        closeTrailer();
+      }
+    }
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closeTrailer();
+      }
+    });
   </script>
 
 </body>
