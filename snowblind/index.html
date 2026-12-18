@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>The Snowblind Series | Sinister Books Press</title>
+  <title>SNOWBLIND Series | Sinister Books Press</title>
 
   <meta
     name="description"
-    content="Explore the complete six-volume Snowblind Series by Eric Erter."
+    content="Explore the complete six-volume SNOWBLIND Series from Sinister Books Press."
   />
 
   <style>
@@ -49,13 +49,13 @@
     }
 
     .nav-inner {
-      max-width: 1250px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
     }
 
     .brand {
@@ -69,14 +69,15 @@
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
     }
 
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -95,7 +96,7 @@
       cursor: pointer;
     }
 
-    /* WHITE MASTHEAD */
+    /* MASTHEAD */
 
     .page-masthead {
       background: #ffffff;
@@ -115,8 +116,8 @@
 
     .masthead-logo {
       display: flex;
-      align-items: center;
       justify-content: flex-start;
+      align-items: center;
     }
 
     .masthead-logo img {
@@ -129,30 +130,45 @@
     .masthead-copy h1 {
       margin: 0 0 10px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.35rem, 5vw, 4.2rem);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
       line-height: 1;
-      letter-spacing: 0.03em;
       color: #111;
     }
 
     .masthead-copy p {
-      max-width: 760px;
       margin: 0;
+      max-width: 760px;
       color: #444;
       font-size: clamp(1rem, 1.7vw, 1.15rem);
-      line-height: 1.6;
     }
 
     /* MAIN */
 
     main {
-      max-width: 1250px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 52px 24px 90px;
+      padding: 54px 24px 90px;
+    }
+
+    .intro {
+      max-width: 860px;
+      margin: 0 auto 46px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .intro p {
+      margin: 0 0 14px;
+      color: #bdbdbd;
     }
 
     .section-heading {
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
     .section-heading h2 {
@@ -173,60 +189,24 @@
       margin: 72px 0;
     }
 
-    /* SERIES INTRO */
-
-    .series-intro {
-      display: grid;
-      grid-template-columns: minmax(280px, 420px) 1fr;
-      gap: 42px;
-      align-items: center;
-      background: #101010;
-      border: 1px solid #272727;
-      border-radius: 10px;
-      padding: 30px;
-    }
-
-    .series-intro img {
-      width: 100%;
-      border-radius: 6px;
-    }
-
-    .series-copy h2 {
-      margin: 0 0 14px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 4vw, 3rem);
-    }
-
-    .series-copy p {
-      color: #c7c7c7;
-      margin-top: 0;
-      margin-bottom: 18px;
-    }
-
     /* TRAILER */
 
     .trailer-section {
+      max-width: 760px;
+      margin: 0 auto;
       text-align: center;
     }
 
-    .trailer-wrap {
-      max-width: 430px;
-      margin: 0 auto;
-      padding: 18px;
-      background: #101010;
+    .trailer-section video {
+      width: 100%;
+      max-height: 650px;
+      object-fit: contain;
+      background: #000;
       border: 1px solid #292929;
       border-radius: 10px;
     }
 
-    .trailer-wrap video {
-      width: 100%;
-      max-height: 76vh;
-      object-fit: contain;
-      background: #000;
-      border-radius: 6px;
-    }
-
-    /* BOOKS */
+    /* READING ORDER */
 
     .book-grid {
       display: grid;
@@ -235,19 +215,23 @@
     }
 
     .book-card {
-      display: grid;
-      grid-template-columns: 250px 1fr;
       background: #101010;
-      border: 1px solid #262626;
+      border: 1px solid #292929;
       border-radius: 10px;
       overflow: hidden;
+    }
+
+    .book-card-inner {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      min-height: 100%;
     }
 
     .book-cover-wrap {
       background: #050505;
       display: flex;
-      align-items: flex-start;
       justify-content: center;
+      align-items: flex-start;
     }
 
     .book-cover {
@@ -256,31 +240,29 @@
       object-fit: contain;
     }
 
-    .book-info {
-      padding: 26px;
+    .book-copy {
+      padding: 28px;
       display: flex;
       flex-direction: column;
     }
 
-    .book-label {
-      margin-bottom: 7px;
+    .book-number {
+      margin-bottom: 8px;
       text-transform: uppercase;
-      letter-spacing: 0.15em;
+      letter-spacing: 0.16em;
       font-size: 0.72rem;
       color: #888;
     }
 
-    .book-info h3 {
-      margin: 0 0 12px;
+    .book-copy h3 {
+      margin: 0 0 14px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.6rem;
-      line-height: 1.2;
+      font-size: 1.7rem;
     }
 
-    .book-info p {
-      margin-top: 0;
-      margin-bottom: 18px;
-      color: #c3c3c3;
+    .book-copy p {
+      margin: 0 0 20px;
+      color: #c4c4c4;
     }
 
     .button-row {
@@ -296,7 +278,6 @@
       padding: 10px 15px;
       border-radius: 4px;
       border: 1px solid #666;
-      background: transparent;
       color: #f2f2f2;
       font-size: 0.88rem;
       transition: 0.2s ease;
@@ -317,24 +298,26 @@
 
     .hardcover-grid {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 20px;
-      align-items: start;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 18px;
     }
 
-    .hardcover-item {
-      text-align: center;
+    .hardcover-card {
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      overflow: hidden;
+      padding: 14px;
     }
 
     .hardcover-image-box {
-      width: 100%;
       height: 420px;
-      background: #050505;
-      border-radius: 6px;
-      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
+      background: #050505;
+      border-radius: 6px;
+      overflow: hidden;
     }
 
     .hardcover-image-box img {
@@ -343,14 +326,12 @@
       object-fit: contain;
     }
 
-    .hardcover-item h3 {
-      margin: 12px 0 0;
+    .hardcover-card h3 {
+      margin: 14px 0 2px;
+      text-align: center;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1rem;
-      font-weight: normal;
     }
-
-    /* FOOTER */
 
     footer {
       border-top: 1px solid #252525;
@@ -361,28 +342,32 @@
       background: #050505;
     }
 
-    /* TABLET */
-
     @media (max-width: 1100px) {
-
       .book-grid {
         grid-template-columns: 1fr;
-      }
-
-      .book-card {
-        grid-template-columns: 280px 1fr;
       }
 
       .hardcover-grid {
         grid-template-columns: repeat(3, 1fr);
       }
-
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 900px) {
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
 
-    @media (max-width: 1050px) {
+      .masthead-logo img {
+        width: 210px;
+      }
 
+      .book-card-inner {
+        grid-template-columns: 300px 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -404,38 +389,6 @@
         display: flex;
       }
 
-    }
-
-    @media (max-width: 900px) {
-
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .series-intro {
-        grid-template-columns: 1fr;
-      }
-
-      .series-intro img {
-        max-width: 480px;
-        margin: 0 auto;
-      }
-
-      .hardcover-image-box {
-        height: 380px;
-      }
-
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
-
       .page-masthead-inner {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -455,7 +408,7 @@
         margin: 0 auto;
       }
 
-      .book-card {
+      .book-card-inner {
         grid-template-columns: 1fr;
       }
 
@@ -471,39 +424,26 @@
       .hardcover-image-box {
         height: 360px;
       }
-
     }
 
     @media (max-width: 500px) {
-
       .hardcover-grid {
         grid-template-columns: 1fr;
-      }
-
-      .hardcover-item {
-        max-width: 320px;
-        margin: 0 auto;
-        width: 100%;
       }
 
       .hardcover-image-box {
         height: 420px;
       }
-
     }
-
   </style>
 </head>
 
 <body>
 
   <header class="navbar">
-
     <div class="nav-inner">
 
-      <a class="brand" href="/">
-        SINISTER BOOKS
-      </a>
+      <a class="brand" href="/">SINISTER BOOKS</a>
 
       <button
         class="menu-button"
@@ -515,142 +455,79 @@
       </button>
 
       <nav class="nav-links" id="navLinks">
-
-        <a href="/">
-          Home
-        </a>
-
-        <a href="/books/">
-          Books
-        </a>
-
-        <a href="/snowblind/" class="active">
-          Snowblind
-        </a>
-
-        <a href="/coming-soon/">
-          Coming Soon
-        </a>
-
-        <a href="/authors/">
-          Meet the Authors
-        </a>
-
-        <a href="/amazing-arya/">
-          Amazing Arya
-        </a>
-
-        <a href="/readers/">
-          Readers
-        </a>
-
-        <a href="/signed-copies/">
-          Signed Copies
-        </a>
-
+        <a href="/">Home</a>
+        <a href="/books/">Books</a>
+        <a href="/snowblind/" class="active">SNOWBLIND Series</a>
+        <a href="/home-series/">HOME Series</a>
+        <a href="/coming-soon/">Coming Soon</a>
+        <a href="/authors/">Meet the Authors</a>
+        <a href="/amazing-arya/">Amazing Arya</a>
+        <a href="/readers/">Readers</a>
+        <a href="/signed-copies/">Signed Copies</a>
       </nav>
 
     </div>
-
   </header>
 
 
   <section class="page-masthead">
-
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
-
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
-
       </div>
 
       <div class="masthead-copy">
-
-        <h1>THE SNOWBLIND SERIES</h1>
+        <h1>SNOWBLIND Series</h1>
 
         <p>
-          A six-volume saga of survival, loyalty, faith, transformation, and
-          the choices people make when the world they knew no longer exists.
+          The complete six-volume saga from Snowblind through Ascension.
         </p>
-
       </div>
 
     </div>
-
   </section>
 
 
   <main>
 
-    <section>
+    <section class="intro">
 
-      <div class="series-intro">
+      <h2>The Story Begins in the Mountains</h2>
 
-        <img
-          src="../ec1e2223-5aea-4fb8-8018-610af82b28a4.png"
-          alt="The Snowblind Series"
-        />
+      <p>
+        What begins as a bachelor-party road trip from Minneapolis to Las Vegas
+        becomes something none of them could have prepared for.
+      </p>
 
-        <div class="series-copy">
-
-          <h2>Where It Begins</h2>
-
-          <p>
-            What begins as a carefree road trip from Minneapolis to Las Vegas
-            for a bachelor party quickly becomes a fight for survival in the
-            mountains.
-          </p>
-
-          <p>
-            From there, the story grows far beyond the original group,
-            following the consequences of what happened and the people forced
-            to decide what comes next.
-          </p>
-
-        </div>
-
-      </div>
+      <p>
+        The SNOWBLIND Series follows the consequences of that journey across
+        six novels.
+      </p>
 
     </section>
 
 
+    <!-- SERIES TRAILER -->
 
-    <div class="divider"></div>
-
-
-
-    <section class="trailer-section">
+    <section>
 
       <div class="section-heading">
-
-        <h2>Watch the Trailer</h2>
-
-        <p>
-          Enter the world of Snowblind.
-        </p>
-
+        <h2>Series Trailer</h2>
       </div>
 
-
-      <div class="trailer-wrap">
+      <div class="trailer-section">
 
         <video
           controls
           playsinline
           preload="metadata"
+          src="../Snowblind_web.mp4"
         >
-
-          <source
-            src="../Snowblind_web.mp4"
-            type="video/mp4"
-          />
-
           Your browser does not support video playback.
-
         </video>
 
       </div>
@@ -658,10 +535,10 @@
     </section>
 
 
-
     <div class="divider"></div>
 
 
+    <!-- READING ORDER -->
 
     <section>
 
@@ -670,7 +547,7 @@
         <h2>Reading Order</h2>
 
         <p>
-          Follow the complete six-volume story from beginning to end.
+          Read the complete six-volume series in this order.
         </p>
 
       </div>
@@ -678,279 +555,285 @@
 
       <div class="book-grid">
 
-        <!-- SNOWBLIND -->
+        <!-- BOOK 1 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../Screenshot_20260820_111418_Gallery.jpg"
-              alt="Snowblind book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book One
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../Screenshot_20260820_111418_Gallery.jpg"
+                alt="Snowblind book cover"
+              />
             </div>
 
-            <h3>Snowblind</h3>
+            <div class="book-copy">
 
-            <p>
-              A bachelor-party road trip into the mountains becomes a fight to
-              survive something none of them understand.
-            </p>
+              <div class="book-number">Book One</div>
 
-            <div class="button-row">
+              <h3>Snowblind</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0GVZR2H19"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                A bachelor-party road trip into the mountains becomes a fight
+                to survive something none of them understand.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GVZR2H19"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- ISOLATION -->
+        <!-- BOOK 2 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../02-isolation-full-wrap-collector-edition.png"
-              alt="Isolation book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book Two
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../02-isolation-full-wrap-collector-edition.png"
+                alt="Isolation book cover"
+              />
             </div>
 
-            <h3>Isolation</h3>
+            <div class="book-copy">
 
-            <p>
-              The survivors leave the mountains behind, but what happened there
-              refuses to remain contained.
-            </p>
+              <div class="book-number">Book Two</div>
 
-            <div class="button-row">
+              <h3>Isolation</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0GWQVNM96"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                The survivors move beyond the mountains and deeper into the
+                mystery of what they encountered there.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GWQVNM96"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- SCHISM -->
+        <!-- BOOK 3 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../03-schism-full-wrap-collector-edition.png"
-              alt="Schism book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book Three
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../03-schism-full-wrap-collector-edition.png"
+                alt="Schism book cover"
+              />
             </div>
 
-            <h3>Schism</h3>
+            <div class="book-copy">
 
-            <p>
-              The journey continues as alliances fracture and survival becomes
-              inseparable from questions of trust and responsibility.
-            </p>
+              <div class="book-number">Book Three</div>
 
-            <div class="button-row">
+              <h3>Schism</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0GYRP9768"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                Alliances begin to fracture as the consequences of earlier
+                choices spread far beyond the original survivors.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GYRP9768"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- HERESY -->
+        <!-- BOOK 4 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../heresy-photorealistic-modern-truck-cover-v2.png"
-              alt="Heresy book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book Four
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../heresy-photorealistic-modern-truck-cover-v2.png"
+                alt="Heresy book cover"
+              />
             </div>
 
-            <h3>Heresy</h3>
+            <div class="book-copy">
 
-            <p>
-              Questions of loyalty, faith, responsibility, and redemption move
-              to the center of the story.
-            </p>
+              <div class="book-number">Book Four</div>
 
-            <div class="button-row">
+              <h3>Heresy</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0H3P17PM2"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                Questions of loyalty, faith, responsibility, and redemption
+                become impossible to avoid.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3P17PM2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- ASCENSION PART ONE -->
+        <!-- BOOK 5 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../ascension-part-one-council-arrival-cover-v3.png"
-              alt="Ascension Part One book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book Five
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../ascension-part-one-council-arrival-cover-v3.png"
+                alt="Ascension Part One book cover"
+              />
             </div>
 
-            <h3>Ascension: Part One</h3>
+            <div class="book-copy">
 
-            <p>
-              The saga enters its final movement as the survivors face the full
-              consequences of everything that began in the mountains.
-            </p>
+              <div class="book-number">Book Five</div>
 
-            <div class="button-row">
+              <h3>Ascension: Part One</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0H3YWLP8Z"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                The series enters its final movement as the full implications
+                of everything that began in the mountains come into focus.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3YWLP8Z"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
 
-        <!-- ASCENSION PART TWO -->
+        <!-- BOOK 6 -->
 
         <article class="book-card">
+          <div class="book-card-inner">
 
-          <div class="book-cover-wrap">
-
-            <img
-              class="book-cover"
-              src="../ascension-part-two-town-attack-cover-v1.png"
-              alt="Ascension Part Two book cover"
-            />
-
-          </div>
-
-
-          <div class="book-info">
-
-            <div class="book-label">
-              Book Six
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../ascension-part-two-town-attack-cover-v1.png"
+                alt="Ascension Part Two book cover"
+              />
             </div>
 
-            <h3>Ascension: Part Two</h3>
+            <div class="book-copy">
 
-            <p>
-              The complete Snowblind story reaches its conclusion as every
-              choice, sacrifice, and unresolved question finally comes due.
-            </p>
+              <div class="book-number">Book Six</div>
 
-            <div class="button-row">
+              <h3>Ascension: Part Two</h3>
 
-              <a
-                class="button primary"
-                href="https://www.amazon.com/dp/B0H3ZN22TJ"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on Amazon
-              </a>
+              <p>
+                The choices, sacrifices, and questions that shaped the saga
+                finally come due in the concluding volume.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3ZN22TJ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
 
             </div>
 
           </div>
-
         </article>
 
       </div>
@@ -958,21 +841,19 @@
     </section>
 
 
-
     <div class="divider"></div>
 
 
-
-    <!-- HARDCOVER EDITIONS -->
+    <!-- HARDCOVERS -->
 
     <section>
 
       <div class="section-heading">
 
-        <h2>Hardcover Editions</h2>
+        <h2>Collector Hardcover Editions</h2>
 
         <p>
-          Alternate hardcover artwork from across the Snowblind Series.
+          Hardcover editions featuring alternate artwork for the series.
         </p>
 
       </div>
@@ -980,84 +861,74 @@
 
       <div class="hardcover-grid">
 
-        <div class="hardcover-item">
+        <article class="hardcover-card">
 
           <div class="hardcover-image-box">
-
             <img
               src="../IMG_20260409_124820.jpg"
-              alt="Snowblind hardcover"
+              alt="Snowblind hardcover edition"
             />
-
           </div>
 
           <h3>Snowblind</h3>
 
-        </div>
+        </article>
 
 
-        <div class="hardcover-item">
+        <article class="hardcover-card">
 
           <div class="hardcover-image-box">
-
             <img
               src="../ChatGPT Image Apr 2, 2026, 07_27_33 PM.png"
-              alt="Isolation hardcover"
+              alt="Isolation hardcover edition"
             />
-
           </div>
 
           <h3>Isolation</h3>
 
-        </div>
+        </article>
 
 
-        <div class="hardcover-item">
+        <article class="hardcover-card">
 
           <div class="hardcover-image-box">
-
             <img
               src="../Urban divides in glowing chaos.png"
-              alt="Schism hardcover"
+              alt="Schism hardcover edition"
             />
-
           </div>
 
           <h3>Schism</h3>
 
-        </div>
+        </article>
 
 
-        <div class="hardcover-item">
+        <article class="hardcover-card">
 
           <div class="hardcover-image-box">
-
             <img
               src="../ChatGPT Image May 14, 2026, 09_29_16 PM.png"
-              alt="Heresy hardcover"
+              alt="Heresy hardcover edition"
             />
-
           </div>
 
           <h3>Heresy</h3>
 
-        </div>
+        </article>
 
 
-        <div class="hardcover-item">
+        <article class="hardcover-card">
 
           <div class="hardcover-image-box">
-
             <img
               src="../ChatGPT Image May 22, 2026, 07_59_53 PM.png"
-              alt="Ascension hardcover"
+              alt="Ascension hardcover edition"
             />
-
           </div>
 
           <h3>Ascension</h3>
 
-        </div>
+        </article>
 
       </div>
 
@@ -1072,15 +943,11 @@
 
 
   <script>
-
     function toggleMenu() {
-
       document
         .getElementById("navLinks")
         .classList.toggle("show");
-
     }
-
   </script>
 
 </body>
