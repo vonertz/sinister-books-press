@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Authors | Sinister Books Press</title>
+  <title>SNOWBLIND Series | Sinister Books Press</title>
 
   <meta
     name="description"
-    content="Meet the writers behind Sinister Books Press."
+    content="Explore the complete six-volume SNOWBLIND Series from Sinister Books Press."
   />
 
   <style>
@@ -32,7 +32,8 @@
       color: inherit;
     }
 
-    img {
+    img,
+    video {
       max-width: 100%;
       display: block;
     }
@@ -48,13 +49,13 @@
     }
 
     .nav-inner {
-      max-width: 1250px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 22px;
     }
 
     .brand {
@@ -68,14 +69,15 @@
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       align-items: center;
     }
 
     .nav-links a {
       text-decoration: none;
       color: #d9d9d9;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
@@ -94,7 +96,7 @@
       cursor: pointer;
     }
 
-    /* WHITE MASTHEAD */
+    /* MASTHEAD */
 
     .page-masthead {
       background: #ffffff;
@@ -114,8 +116,8 @@
 
     .masthead-logo {
       display: flex;
-      align-items: center;
       justify-content: flex-start;
+      align-items: center;
     }
 
     .masthead-logo img {
@@ -128,26 +130,57 @@
     .masthead-copy h1 {
       margin: 0 0 10px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.5rem, 5vw, 4.4rem);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
       line-height: 1;
-      letter-spacing: 0.03em;
       color: #111;
     }
 
     .masthead-copy p {
-      max-width: 760px;
       margin: 0;
+      max-width: 760px;
       color: #444;
       font-size: clamp(1rem, 1.7vw, 1.15rem);
-      line-height: 1.6;
     }
 
     /* MAIN */
 
     main {
-      max-width: 1150px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 52px 24px 90px;
+      padding: 54px 24px 90px;
+    }
+
+    .intro {
+      max-width: 860px;
+      margin: 0 auto 46px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .intro p {
+      margin: 0 0 14px;
+      color: #bdbdbd;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: #aaa;
+      max-width: 780px;
     }
 
     .divider {
@@ -156,77 +189,149 @@
       margin: 72px 0;
     }
 
-    /* AUTHOR PROFILE */
+    /* TRAILER */
 
-    .author-card {
+    .trailer-section {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .trailer-section video {
+      width: 100%;
+      max-height: 650px;
+      object-fit: contain;
+      background: #000;
+      border: 1px solid #292929;
+      border-radius: 10px;
+    }
+
+    /* READING ORDER */
+
+    .book-grid {
       display: grid;
-      grid-template-columns: minmax(300px, 390px) 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 34px;
+    }
+
+    .book-card {
       background: #101010;
-      border: 1px solid #272727;
+      border: 1px solid #292929;
       border-radius: 10px;
       overflow: hidden;
     }
 
-    .author-photo {
-      background: #050505;
-      display: flex;
-      align-items: flex-start;
-      justify-content: center;
+    .book-card-inner {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      min-height: 100%;
     }
 
-    .author-photo img {
+    .book-cover-wrap {
+      background: #050505;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .book-cover {
       width: 100%;
       height: auto;
       object-fit: contain;
     }
 
-    .author-info {
-      padding: 40px;
+    .book-copy {
+      padding: 28px;
       display: flex;
       flex-direction: column;
-      justify-content: center;
     }
 
-    .author-label {
+    .book-number {
       margin-bottom: 8px;
-      color: #999;
       text-transform: uppercase;
       letter-spacing: 0.16em;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
+      color: #888;
     }
 
-    .author-info h2 {
-      margin: 0 0 18px;
+    .book-copy h3 {
+      margin: 0 0 14px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 5vw, 3rem);
-      line-height: 1.1;
+      font-size: 1.7rem;
     }
 
-    .author-info p {
-      margin: 0 0 18px;
-      color: #c7c7c7;
+    .book-copy p {
+      margin: 0 0 20px;
+      color: #c4c4c4;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 4px;
+      border: 1px solid #666;
+      color: #f2f2f2;
+      font-size: 0.88rem;
+      transition: 0.2s ease;
+    }
+
+    .button.primary {
+      background: #efefef;
+      color: #090909;
+      border-color: #efefef;
+    }
+
+    .button:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    /* HARDCOVER GALLERY */
+
+    .hardcover-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .hardcover-card {
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      overflow: hidden;
+      padding: 14px;
+    }
+
+    .hardcover-image-box {
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #050505;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .hardcover-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .hardcover-card h3 {
+      margin: 14px 0 2px;
+      text-align: center;
+      font-family: Georgia, "Times New Roman", serif;
       font-size: 1rem;
     }
-
-    .author-info p:last-child {
-      margin-bottom: 0;
-    }
-
-    /* DUO PROFILE */
-
-    .author-card.reverse {
-      grid-template-columns: 1fr minmax(300px, 390px);
-    }
-
-    .author-card.reverse .author-photo {
-      order: 2;
-    }
-
-    .author-card.reverse .author-info {
-      order: 1;
-    }
-
-    /* FOOTER */
 
     footer {
       border-top: 1px solid #252525;
@@ -237,10 +342,32 @@
       background: #050505;
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 1100px) {
+      .book-grid {
+        grid-template-columns: 1fr;
+      }
 
-    @media (max-width: 1050px) {
+      .hardcover-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
 
+    @media (max-width: 900px) {
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
+
+      .masthead-logo img {
+        width: 210px;
+      }
+
+      .book-card-inner {
+        grid-template-columns: 300px 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
@@ -262,46 +389,6 @@
         display: flex;
       }
 
-    }
-
-    /* TABLET */
-
-    @media (max-width: 900px) {
-
-      .page-masthead-inner {
-        grid-template-columns: 220px 1fr;
-        gap: 30px;
-      }
-
-      .masthead-logo img {
-        width: 210px;
-      }
-
-      .author-card,
-      .author-card.reverse {
-        grid-template-columns: 1fr;
-      }
-
-      .author-card.reverse .author-photo,
-      .author-card.reverse .author-info {
-        order: initial;
-      }
-
-      .author-photo img {
-        max-width: 500px;
-        margin: 0 auto;
-      }
-
-      .author-info {
-        padding: 32px;
-      }
-
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 760px) {
-
       .page-masthead-inner {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -321,28 +408,42 @@
         margin: 0 auto;
       }
 
-      .author-info {
-        padding: 28px 24px;
+      .book-card-inner {
+        grid-template-columns: 1fr;
       }
 
-      .author-photo img {
-        max-width: 380px;
+      .book-cover {
+        max-width: 360px;
+        margin: 0 auto;
       }
 
+      .hardcover-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hardcover-image-box {
+        height: 360px;
+      }
     }
 
+    @media (max-width: 500px) {
+      .hardcover-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hardcover-image-box {
+        height: 420px;
+      }
+    }
   </style>
 </head>
 
 <body>
 
   <header class="navbar">
-
     <div class="nav-inner">
 
-      <a class="brand" href="/">
-        SINISTER BOOKS
-      </a>
+      <a class="brand" href="/">SINISTER BOOKS</a>
 
       <button
         class="menu-button"
@@ -354,195 +455,482 @@
       </button>
 
       <nav class="nav-links" id="navLinks">
-
-        <a href="/">
-          Home
-        </a>
-
-        <a href="/books/">
-          Books
-        </a>
-
-        <a href="/snowblind/">
-          Snowblind
-        </a>
-
-        <a href="/coming-soon/">
-          Coming Soon
-        </a>
-
-        <a href="/authors/" class="active">
-          Meet the Authors
-        </a>
-
-        <a href="/amazing-arya/">
-          Amazing Arya
-        </a>
-
-        <a href="/readers/">
-          Readers
-        </a>
-
-        <a href="/signed-copies/">
-          Signed Copies
-        </a>
-
+        <a href="/">Home</a>
+        <a href="/books/">Books</a>
+        <a href="/snowblind/" class="active">SNOWBLIND Series</a>
+        <a href="/home-series/">HOME Series</a>
+        <a href="/coming-soon/">Coming Soon</a>
+        <a href="/authors/">Meet the Authors</a>
+        <a href="/amazing-arya/">Amazing Arya</a>
+        <a href="/readers/">Readers</a>
+        <a href="/signed-copies/">Signed Copies</a>
       </nav>
 
     </div>
-
   </header>
 
 
-  <!-- WHITE MASTHEAD -->
-
   <section class="page-masthead">
-
     <div class="page-masthead-inner">
 
       <div class="masthead-logo">
-
         <img
           src="../FB_IMG_1776374972363.jpg"
           alt="Sinister Books"
         />
-
       </div>
 
       <div class="masthead-copy">
-
-        <h1>AUTHORS</h1>
+        <h1>SNOWBLIND Series</h1>
 
         <p>
-          Meet the writers behind Sinister Books Press, from dark fiction and
-          literary drama to adventures created for young readers.
+          The complete six-volume saga from Snowblind through Ascension.
         </p>
-
       </div>
 
     </div>
-
   </section>
 
 
   <main>
 
-    <!-- ERIC ERTER -->
+    <section class="intro">
 
-    <section>
+      <h2>The Story Begins in the Mountains</h2>
 
-      <article class="author-card">
+      <p>
+        What begins as a bachelor-party road trip from Minneapolis to Las Vegas
+        becomes something none of them could have prepared for.
+      </p>
 
-        <div class="author-photo">
-
-          <img
-            src="../slimmer_portrait_download.png"
-            alt="Eric Erter"
-          />
-
-        </div>
-
-
-        <div class="author-info">
-
-          <div class="author-label">
-            Author / Founder
-          </div>
-
-          <h2>Eric Erter</h2>
-
-          <p>
-            Eric Erter writes across horror, suspense, science fiction, and
-            literary drama, united by characters who feel genuine. He is drawn
-            to the quiet moments between the action—the conversations and
-            private fears that reveal who people are.
-          </p>
-
-          <p>
-            Erter began writing in high school, where his poems and short
-            stories were published, and later studied creative writing in
-            college. His background includes comics, screenwriting, and film
-            criticism. For the past twenty years, he has worked as a utility
-            lineman.
-          </p>
-
-          <p>
-            His work includes the six-volume Snowblind Series, Before the
-            Streetlights, Animal Hours, The Tides That Bind, Old Money,
-            Goodnight, House, and Operation: Silver Kite. His life as a husband
-            and father of three strongly influences his writing.
-          </p>
-
-          <p>
-            Influenced by Stephen King, Neil Gaiman, Michael Connelly, films,
-            comics, and story-driven games, Erter founded Sinister Books for
-            stories that disturb without relying on gore. He lives with his
-            family in Arlington, Texas.
-          </p>
-
-        </div>
-
-      </article>
+      <p>
+        The SNOWBLIND Series follows the consequences of that journey across
+        six novels.
+      </p>
 
     </section>
 
+
+    <!-- SERIES TRAILER -->
+
+    <section>
+
+      <div class="section-heading">
+        <h2>Series Trailer</h2>
+      </div>
+
+      <div class="trailer-section">
+
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          src="../Snowblind_web.mp4"
+        >
+          Your browser does not support video playback.
+        </video>
+
+      </div>
+
+    </section>
 
 
     <div class="divider"></div>
 
 
-
-    <!-- ERIC & ARYA -->
+    <!-- READING ORDER -->
 
     <section>
 
-      <article class="author-card reverse">
+      <div class="section-heading">
 
-        <div class="author-photo">
+        <h2>Reading Order</h2>
 
-          <img
-            src="../20260418_163658.jpg"
-            alt="Eric and Arya Erter"
-          />
+        <p>
+          Read the complete six-volume series in this order.
+        </p>
 
-        </div>
+      </div>
 
 
-        <div class="author-info">
+      <div class="book-grid">
 
-          <div class="author-label">
-            Father-Daughter Writing Team
+        <!-- BOOK 1 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../Screenshot_20260820_111418_Gallery.jpg"
+                alt="Snowblind book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book One</div>
+
+              <h3>Snowblind</h3>
+
+              <p>
+                A bachelor-party road trip into the mountains becomes a fight
+                to survive something none of them understand.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GVZR2H19"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
+        <!-- BOOK 2 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../02-isolation-full-wrap-collector-edition.png"
+                alt="Isolation book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book Two</div>
+
+              <h3>Isolation</h3>
+
+              <p>
+                The survivors move beyond the mountains and deeper into the
+                mystery of what they encountered there.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GWQVNM96"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
+        <!-- BOOK 3 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../03-schism-full-wrap-collector-edition.png"
+                alt="Schism book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book Three</div>
+
+              <h3>Schism</h3>
+
+              <p>
+                Alliances begin to fracture as the consequences of earlier
+                choices spread far beyond the original survivors.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0GYRP9768"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
+        <!-- BOOK 4 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../heresy-photorealistic-modern-truck-cover-v2.png"
+                alt="Heresy book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book Four</div>
+
+              <h3>Heresy</h3>
+
+              <p>
+                Questions of loyalty, faith, responsibility, and redemption
+                become impossible to avoid.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3P17PM2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
+        <!-- BOOK 5 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../ascension-part-one-council-arrival-cover-v3.png"
+                alt="Ascension Part One book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book Five</div>
+
+              <h3>Ascension: Part One</h3>
+
+              <p>
+                The series enters its final movement as the full implications
+                of everything that began in the mountains come into focus.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3YWLP8Z"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+
+        <!-- BOOK 6 -->
+
+        <article class="book-card">
+          <div class="book-card-inner">
+
+            <div class="book-cover-wrap">
+              <img
+                class="book-cover"
+                src="../ascension-part-two-town-attack-cover-v1.png"
+                alt="Ascension Part Two book cover"
+              />
+            </div>
+
+            <div class="book-copy">
+
+              <div class="book-number">Book Six</div>
+
+              <h3>Ascension: Part Two</h3>
+
+              <p>
+                The choices, sacrifices, and questions that shaped the saga
+                finally come due in the concluding volume.
+              </p>
+
+              <div class="button-row">
+
+                <a
+                  class="button primary"
+                  href="https://www.amazon.com/dp/B0H3ZN22TJ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on Amazon
+                </a>
+
+                <a class="button" href="/signed-copies/">
+                  Signed Copy
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <div class="divider"></div>
+
+
+    <!-- HARDCOVERS -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <h2>Collector Hardcover Editions</h2>
+
+        <p>
+          Hardcover editions featuring alternate artwork for the series.
+        </p>
+
+      </div>
+
+
+      <div class="hardcover-grid">
+
+        <article class="hardcover-card">
+
+          <div class="hardcover-image-box">
+            <img
+              src="../IMG_20260409_124820.jpg"
+              alt="Snowblind hardcover edition"
+            />
           </div>
 
-          <h2>Eric &amp; Arya Erter</h2>
+          <h3>Snowblind</h3>
 
-          <p>
-            Eric and Arya Erter are a father-daughter writing team behind the
-            Amazing Arya Adventures.
-          </p>
+        </article>
 
-          <p>
-            The fictional Arya is inspired by real experiences, family
-            adventures, and the kind of imagination that can turn an ordinary
-            day into something much bigger. The books are built around
-            curiosity, humor, discovery, and a little bit of magic.
-          </p>
 
-          <p>
-            Arya enjoys reading, writing, and art, along with ice hockey,
-            figure skating, taekwondo, and gymnastics. She is also a gamer who
-            enjoys Roblox and Minecraft, and her favorite movie is Coraline.
-          </p>
+        <article class="hardcover-card">
 
-          <p>
-            Together, Eric and Arya turn those interests and experiences into
-            colorful adventures designed to make young readers laugh, imagine,
-            and explore.
-          </p>
+          <div class="hardcover-image-box">
+            <img
+              src="../ChatGPT Image Apr 2, 2026, 07_27_33 PM.png"
+              alt="Isolation hardcover edition"
+            />
+          </div>
 
-        </div>
+          <h3>Isolation</h3>
 
-      </article>
+        </article>
+
+
+        <article class="hardcover-card">
+
+          <div class="hardcover-image-box">
+            <img
+              src="../Urban divides in glowing chaos.png"
+              alt="Schism hardcover edition"
+            />
+          </div>
+
+          <h3>Schism</h3>
+
+        </article>
+
+
+        <article class="hardcover-card">
+
+          <div class="hardcover-image-box">
+            <img
+              src="../ChatGPT Image May 14, 2026, 09_29_16 PM.png"
+              alt="Heresy hardcover edition"
+            />
+          </div>
+
+          <h3>Heresy</h3>
+
+        </article>
+
+
+        <article class="hardcover-card">
+
+          <div class="hardcover-image-box">
+            <img
+              src="../ChatGPT Image May 22, 2026, 07_59_53 PM.png"
+              alt="Ascension hardcover edition"
+            />
+          </div>
+
+          <h3>Ascension</h3>
+
+        </article>
+
+      </div>
 
     </section>
 
@@ -555,15 +943,11 @@
 
 
   <script>
-
     function toggleMenu() {
-
       document
         .getElementById("navLinks")
         .classList.toggle("show");
-
     }
-
   </script>
 
 </body>
