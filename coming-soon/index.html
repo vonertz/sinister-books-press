@@ -32,6 +32,11 @@
       color: inherit;
     }
 
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
     /* NAVIGATION */
 
     .navbar {
@@ -157,37 +162,17 @@
       overflow: hidden;
     }
 
-    .cover-placeholder {
-      min-height: 500px;
-      padding: 34px;
-      background:
-        linear-gradient(
-          160deg,
-          #050505 0%,
-          #171717 48%,
-          #070707 100%
-        );
-      border-right: 1px solid #292929;
+    .cover-wrap {
+      background: #050505;
       display: flex;
-      flex-direction: column;
+      align-items: flex-start;
       justify-content: center;
-      text-align: center;
     }
 
-    .cover-placeholder .small {
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: #777;
-      font-size: 0.72rem;
-      margin-bottom: 18px;
-    }
-
-    .cover-placeholder h2 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      line-height: 1;
-      letter-spacing: 0.05em;
+    .cover-wrap img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
     }
 
     .release-copy {
@@ -330,10 +315,6 @@
         grid-template-columns: 290px 1fr;
       }
 
-      .cover-placeholder {
-        min-height: 430px;
-      }
-
       .release-copy {
         padding: 34px 30px 36px 0;
       }
@@ -384,10 +365,14 @@
         grid-template-columns: 1fr;
       }
 
-      .cover-placeholder {
-        min-height: 350px;
-        border-right: none;
+      .cover-wrap {
         border-bottom: 1px solid #292929;
+      }
+
+      .cover-wrap img {
+        width: 100%;
+        max-width: 420px;
+        margin: 0 auto;
       }
 
       .release-copy {
@@ -404,7 +389,6 @@
 <body>
 
   <header class="navbar">
-
     <div class="nav-inner">
 
       <a class="brand" href="/">
@@ -421,7 +405,6 @@
       </button>
 
       <nav class="nav-links" id="navLinks">
-
         <a href="/">Home</a>
         <a href="/books/">Books</a>
         <a href="/snowblind/">Snowblind</a>
@@ -430,11 +413,9 @@
         <a href="/amazing-arya/">Amazing Arya</a>
         <a href="/readers/">Readers</a>
         <a href="/signed-copies/">Signed Copies</a>
-
       </nav>
 
     </div>
-
   </header>
 
 
@@ -472,15 +453,12 @@
 
     <section class="release-card">
 
-      <div class="cover-placeholder">
+      <div class="cover-wrap">
 
-        <div class="small">
-          Coming January 1, 2027
-        </div>
-
-        <h2>
-          CRAWLSPACE
-        </h2>
+        <img
+          src="../file_000000003ecc81f59be9363fcc69083a.png"
+          alt="CRAWLSPACE book cover"
+        />
 
       </div>
 
