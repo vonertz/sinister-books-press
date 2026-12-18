@@ -432,12 +432,13 @@
     }
 
     @media (max-width: 760px) {
-      .menu-button {
-        display: block;
-      }
-
       .nav-inner {
         flex-wrap: wrap;
+      }
+
+      .menu-button {
+        display: block;
+        margin-left: auto;
       }
 
       .nav-links {
@@ -445,12 +446,17 @@
         width: 100%;
         flex-direction: column;
         align-items: flex-start;
-        padding: 10px 0 5px;
+        padding: 12px 0 6px;
         gap: 14px;
       }
 
-      .nav-links.show {
+      .nav-links.open {
         display: flex;
+      }
+
+      .nav-links a {
+        width: 100%;
+        padding: 4px 0;
       }
 
       .home-logo {
@@ -494,9 +500,11 @@
 
       <button
         class="menu-button"
+        id="menuButton"
         type="button"
-        onclick="toggleMenu()"
         aria-label="Open navigation menu"
+        aria-controls="navLinks"
+        aria-expanded="false"
       >
         ☰
       </button>
@@ -720,4 +728,258 @@
       <div class="section-heading">
 
         <h2>
-          Explore
+          Explore Sinister Books
+        </h2>
+
+        <p>
+          Discover the SNOWBLIND saga, the HOME Series, adventures for younger
+          readers, and more from Sinister Books.
+        </p>
+
+      </div>
+
+
+      <div class="explore-grid">
+
+        <article class="explore-card">
+
+          <h3>
+            SNOWBLIND Series
+          </h3>
+
+          <p>
+            Explore the complete six-volume saga, reading order, trailers, and
+            collector hardcover editions.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/snowblind/"
+            >
+              Explore SNOWBLIND
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <article class="explore-card">
+
+          <h3>
+            HOME Series
+          </h3>
+
+          <p>
+            Explore three stories about intelligent homes, memory, family,
+            protection, and the technology people invite into their most
+            private spaces.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/home-series/"
+            >
+              Explore HOME
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <article class="explore-card">
+
+          <h3>
+            Amazing Arya Adventures
+          </h3>
+
+          <p>
+            Travel through forests, oceans, space, history, sports, and more
+            with Arya in a children's adventure series by Eric and Arya Erter.
+          </p>
+
+          <div class="button-row">
+
+            <a
+              class="button primary"
+              href="/amazing-arya/"
+            >
+              Meet Amazing Arya
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <div class="goodreads-section">
+
+        <div class="button-row" style="justify-content:center;">
+
+          <a
+            class="button"
+            href="/readers/"
+          >
+            Readers
+          </a>
+
+          <a
+            class="button"
+            href="/signed-copies/"
+          >
+            Signed Copies
+          </a>
+
+          <a
+            class="button"
+            href="https://www.goodreads.com/author/show/69626887.Eric_Erter"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Eric Erter on Goodreads
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- TRAILER MODAL -->
+
+  <div
+    class="trailer-modal"
+    id="trailerModal"
+    aria-hidden="true"
+    onclick="modalBackgroundClose(event)"
+  >
+
+    <div
+      class="trailer-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="trailerTitle"
+    >
+
+      <button
+        class="trailer-close"
+        type="button"
+        aria-label="Close trailer"
+        onclick="closeTrailer()"
+      >
+        ×
+      </button>
+
+      <h2 id="trailerTitle">
+        Trailer
+      </h2>
+
+      <video
+        class="trailer-video"
+        id="trailerVideo"
+        controls
+        playsinline
+        preload="metadata"
+      >
+        Your browser does not support video playback.
+      </video>
+
+    </div>
+
+  </div>
+
+
+  <footer>
+    © 2026 Sinister Books Press
+  </footer>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const menuButton = document.getElementById("menuButton");
+      const navLinks = document.getElementById("navLinks");
+
+      if (menuButton && navLinks) {
+        menuButton.addEventListener("click", function () {
+          const isOpen = navLinks.classList.toggle("open");
+
+          menuButton.setAttribute(
+            "aria-expanded",
+            isOpen ? "true" : "false"
+          );
+
+          menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+          );
+        });
+
+        navLinks.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (window.innerWidth <= 760) {
+              navLinks.classList.remove("open");
+              menuButton.setAttribute("aria-expanded", "false");
+              menuButton.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+              );
+            }
+          });
+        });
+      }
+    });
+
+    function openTrailer(source, title) {
+      const modal = document.getElementById("trailerModal");
+      const video = document.getElementById("trailerVideo");
+      const heading = document.getElementById("trailerTitle");
+
+      heading.textContent = title + " Trailer";
+      video.src = source;
+      video.load();
+
+      modal.classList.add("show");
+      modal.setAttribute("aria-hidden", "false");
+
+      document.body.classList.add("modal-open");
+    }
+
+    function closeTrailer() {
+      const modal = document.getElementById("trailerModal");
+      const video = document.getElementById("trailerVideo");
+
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+
+      modal.classList.remove("show");
+      modal.setAttribute("aria-hidden", "true");
+
+      document.body.classList.remove("modal-open");
+    }
+
+    function modalBackgroundClose(event) {
+      if (event.target.id === "trailerModal") {
+        closeTrailer();
+      }
+    }
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeTrailer();
+      }
+    });
+  </script>
+
+</body>
+</html>
