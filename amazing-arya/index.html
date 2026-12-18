@@ -1,425 +1,404 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <title>Readers | Sinister Books Press</title>
 
   <meta
     name="description"
-    content="Amazing Arya's Adventures by Eric & Arya Erter — children's stories about curiosity, courage, learning, travel, history, food and imagination."
-  >
-
-  <title>Amazing Arya's Adventures | Sinister Books Press</title>
+    content="Connect with Sinister Books, ask the authors a question, and learn about speaking appearances."
+  />
 
   <style>
-
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      background: #f7f4ff;
-      color: #2f2340;
+      margin: 0;
+      background: #080808;
+      color: #f2f2f2;
       font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
+      line-height: 1.6;
     }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* NAVIGATION */
 
     .navbar {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: #050505;
-      border-bottom: 1px solid #292929;
+      background: rgba(0, 0, 0, 0.97);
+      border-bottom: 1px solid #252525;
     }
 
     .nav-inner {
-      max-width: 1200px;
-      min-height: 66px;
-      margin: auto;
-      padding: 0 22px;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 14px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 22px;
     }
 
     .brand {
-      color: white;
-      text-decoration: none;
       font-family: Georgia, "Times New Roman", serif;
-      font-weight: bold;
-      font-size: 16px;
-      letter-spacing: 2px;
+      font-size: 1.05rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
     }
 
     .nav-links {
       display: flex;
+      gap: 16px;
       align-items: center;
-      gap: 24px;
     }
 
     .nav-links a {
-      color: #bbb;
       text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      font-size: 12px;
+      color: #d9d9d9;
+      font-size: 0.84rem;
+      white-space: nowrap;
     }
 
     .nav-links a:hover,
-    .nav-links .active {
-      color: white;
+    .nav-links a.active {
+      color: #ffffff;
     }
 
     .menu-button {
       display: none;
-      width: 46px;
-      height: 42px;
-      color: white;
       background: transparent;
-      border: 1px solid #444;
-      font-size: 24px;
+      border: 1px solid #555;
+      color: white;
+      font-size: 1.45rem;
+      padding: 4px 10px;
+      border-radius: 4px;
       cursor: pointer;
     }
 
-    .hero {
-      padding: 70px 24px 76px;
-      background:
-        radial-gradient(circle at top, #ffffff 0%, #eee8ff 44%, #e1d8ff 100%);
+    /* MASTHEAD */
+
+    .page-masthead {
+      background: #ffffff;
+      color: #111111;
+      border-bottom: 1px solid #d7d7d7;
     }
 
-    .hero-inner {
-      max-width: 1100px;
-      margin: auto;
-      text-align: center;
-    }
-
-    .logo {
-      display: block;
-      width: min(520px, 92%);
-      margin: 0 auto 30px;
-      border-radius: 20px;
-      box-shadow: 0 14px 40px rgba(72, 45, 110, 0.16);
-    }
-
-    .hero h1 {
-      margin-bottom: 14px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(38px, 7vw, 62px);
-      color: #56358e;
-    }
-
-    .hero p {
-      max-width: 760px;
-      margin: auto;
-      color: #655875;
-      font-size: 18px;
-    }
-
-    section {
-      padding: 76px 24px;
-    }
-
-    .section-inner {
-      max-width: 1120px;
-      margin: auto;
-    }
-
-    .eyebrow {
-      margin-bottom: 8px;
-      color: #806ca6;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 11px;
-      font-weight: bold;
-    }
-
-    h2 {
-      margin-bottom: 16px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(32px, 6vw, 48px);
-      color: #472b75;
-    }
-
-    .intro {
-      max-width: 780px;
-      color: #6b6077;
-      font-size: 16px;
-    }
-
-    .alternate {
-      background: #eee8fb;
-      border-top: 1px solid #d7ccee;
-      border-bottom: 1px solid #d7ccee;
-    }
-
-    /* TRAILER */
-
-    .trailer-section {
-      background: #eee8fb;
-      border-top: 1px solid #d7ccee;
-      border-bottom: 1px solid #d7ccee;
-      text-align: center;
-    }
-
-    .trailer-wrap {
-      width: min(380px, 100%);
-      margin: 34px auto 0;
-      overflow: hidden;
-      border-radius: 18px;
-      box-shadow: 0 18px 45px rgba(65, 44, 95, 0.18);
-      background: #000;
-    }
-
-    .trailer-wrap video {
-      display: block;
-      width: 100%;
-      height: auto;
-      background: #000;
-    }
-
-    .trailer-caption {
-      margin-top: 16px;
-      color: #756982;
-      font-size: 14px;
-    }
-
-    /* BOOKS */
-
-    .book-grid {
+    .page-masthead-inner {
+      max-width: 1250px;
+      margin: 0 auto;
+      padding: 26px 24px 24px;
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 34px;
-      margin-top: 40px;
+      grid-template-columns: 280px 1fr;
+      gap: 44px;
+      align-items: center;
     }
 
-    .book-card {
-      overflow: hidden;
-      background: white;
-      border: 1px solid #ddd3ee;
-      border-radius: 18px;
-      box-shadow: 0 10px 28px rgba(65, 44, 95, 0.08);
+    .masthead-logo {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
     }
 
-    .book-image-wrap {
-      padding: 20px;
-      background: #f7f3ff;
-    }
-
-    .book-card img {
-      display: block;
-      width: 100%;
-      max-height: 540px;
+    .masthead-logo img {
+      width: 260px;
+      max-width: 100%;
+      height: auto;
       object-fit: contain;
-      margin: auto;
-      border-radius: 10px;
     }
 
-    .book-content {
+    .masthead-copy h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 5vw, 4.4rem);
+      line-height: 1;
+      letter-spacing: 0.03em;
+      color: #111;
+    }
+
+    .masthead-copy p {
+      max-width: 760px;
+      margin: 0;
+      color: #444;
+      font-size: clamp(1rem, 1.7vw, 1.15rem);
+      line-height: 1.6;
+    }
+
+    /* MAIN */
+
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 54px 24px 90px;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: #aaa;
+      max-width: 800px;
+    }
+
+    .divider {
+      height: 1px;
+      background: #272727;
+      margin: 72px 0;
+    }
+
+    /* APPEARANCES */
+
+    .appearance-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
       padding: 28px;
     }
 
-    .status {
-      display: inline-block;
-      margin-bottom: 12px;
-      padding: 6px 10px;
-      color: #5e448b;
-      background: #eee7fb;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
-      font-size: 10px;
-      font-weight: bold;
+    .appearance-copy {
+      grid-column: 1 / -1;
     }
 
-    .book-content h3 {
-      margin-bottom: 12px;
+    .appearance-copy h3 {
+      margin: 0 0 12px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 28px;
-      color: #3b2857;
+      font-size: 2rem;
     }
 
-    .book-content p {
-      margin-bottom: 22px;
-      color: #6c6176;
-      font-size: 15px;
+    .appearance-copy p {
+      margin: 0 0 14px;
+      color: #c5c5c5;
     }
 
-    .amazon-button {
-      display: inline-block;
-      padding: 12px 18px;
-      color: white;
-      background: #55358c;
-      border-radius: 5px;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      font-size: 11px;
-      font-weight: bold;
+    .appearance-photo {
+      background: #050505;
+      border-radius: 8px;
+      overflow: hidden;
     }
 
-    .amazon-button:hover {
-      background: #37205f;
-    }
-
-    /* THEMES */
-
-    .theme-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      margin-top: 36px;
-    }
-
-    .theme-card {
-      padding: 24px 20px;
-      background: white;
-      border: 1px solid #dcd2ef;
-      border-radius: 14px;
-      text-align: center;
-    }
-
-    .theme-card strong {
-      display: block;
-      margin-bottom: 7px;
-      color: #4b307a;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 20px;
-    }
-
-    .theme-card span {
-      color: #766982;
-      font-size: 14px;
-    }
-
-    /* AUTHORS */
-
-    .authors-layout {
-      display: grid;
-      grid-template-columns: 0.8fr 1.2fr;
-      gap: 45px;
-      align-items: center;
-      margin-top: 36px;
-    }
-
-    .authors-layout img {
+    .appearance-photo img {
       width: 100%;
-      border-radius: 18px;
-      box-shadow: 0 14px 35px rgba(60, 42, 86, 0.14);
+      height: 100%;
+      object-fit: cover;
     }
 
-    .authors-text p {
-      margin-bottom: 18px;
-      color: #695e74;
-      font-size: 16px;
+    .caption {
+      margin-top: 10px;
+      color: #888;
+      font-size: 0.86rem;
     }
 
-    /* FOOTER */
+    /* FORMS */
+
+    .forms-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .form-card {
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .form-card h3 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+    }
+
+    .form-card p {
+      margin: 0 0 20px;
+      color: #bdbdbd;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #ddd;
+      font-size: 0.9rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      margin-bottom: 16px;
+      border: 1px solid #444;
+      border-radius: 4px;
+      background: #090909;
+      color: #f2f2f2;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #888;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 4px;
+      border: 1px solid #666;
+      background: transparent;
+      color: #f2f2f2;
+      font-family: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .button.primary {
+      background: #efefef;
+      color: #090909;
+      border-color: #efefef;
+    }
+
+    .button:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .signed-card {
+      margin-top: 30px;
+      background: #101010;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .signed-card h3 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+    }
+
+    .signed-card p {
+      margin: 0 0 18px;
+      color: #bdbdbd;
+      max-width: 760px;
+    }
 
     footer {
-      padding: 42px 20px;
-      background: #050505;
-      color: #777;
+      border-top: 1px solid #252525;
+      padding: 30px 20px;
       text-align: center;
-      font-size: 13px;
-      letter-spacing: 1px;
+      color: #777;
+      font-size: 0.85rem;
+      background: #050505;
     }
 
-    /* TABLET NAVIGATION */
+    @media (max-width: 900px) {
+      .page-masthead-inner {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+      }
 
-    @media (max-width: 1100px) {
+      .masthead-logo img {
+        width: 210px;
+      }
 
+      .forms-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
       .menu-button {
         display: block;
       }
 
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 66px;
-        left: 0;
-        width: 100%;
-        flex-direction: column;
-        gap: 0;
-        background: #050505;
-        border-bottom: 1px solid #333;
+      .nav-inner {
+        flex-wrap: wrap;
       }
 
-      .nav-links.open {
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 0 5px;
+        gap: 14px;
+      }
+
+      .nav-links.show {
         display: flex;
       }
 
-      .nav-links a {
-        width: 100%;
-        padding: 17px 24px;
-        border-top: 1px solid #222;
-      }
-
-    }
-
-    /* TABLET */
-
-    @media (max-width: 900px) {
-
-      .book-grid {
+      .page-masthead-inner {
         grid-template-columns: 1fr;
+        gap: 16px;
+        text-align: center;
+        padding: 24px 20px 26px;
       }
 
-      .theme-grid {
-        grid-template-columns: repeat(2, 1fr);
+      .masthead-logo {
+        justify-content: center;
       }
 
-      .authors-layout {
+      .masthead-logo img {
+        width: 210px;
+      }
+
+      .masthead-copy p {
+        margin: 0 auto;
+      }
+
+      .appearance-card {
         grid-template-columns: 1fr;
+        padding: 22px;
       }
 
+      .appearance-copy {
+        grid-column: auto;
+      }
     }
-
-    /* MOBILE */
-
-    @media (max-width: 600px) {
-
-      .brand {
-        font-size: 13px;
-      }
-
-      .hero {
-        padding: 48px 20px 56px;
-      }
-
-      section {
-        padding: 58px 20px;
-      }
-
-      .theme-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .book-content {
-        padding: 24px;
-      }
-
-      .trailer-wrap {
-        width: min(340px, 100%);
-      }
-
-    }
-
   </style>
-
 </head>
-
 
 <body>
 
-
-  <nav class="navbar">
+  <header class="navbar">
 
     <div class="nav-inner">
 
@@ -429,524 +408,334 @@
 
       <button
         class="menu-button"
+        type="button"
         onclick="toggleMenu()"
         aria-label="Open navigation menu"
       >
         ☰
       </button>
 
-      <div class="nav-links" id="navLinks">
+      <nav class="nav-links" id="navLinks">
 
         <a href="/">Home</a>
-
         <a href="/books/">Books</a>
-
-        <a href="/snowblind/">Snowblind</a>
-
+        <a href="/snowblind/">SNOWBLIND Series</a>
+        <a href="/home-series/">HOME Series</a>
         <a href="/coming-soon/">Coming Soon</a>
-
-        <a href="/authors/">Authors</a>
-
-        <a href="/amazing-arya/" class="active">Amazing Arya</a>
-
-        <a href="/readers/">Readers</a>
-
+        <a href="/authors/">Meet the Authors</a>
+        <a href="/amazing-arya/">Amazing Arya</a>
+        <a href="/readers/" class="active">Readers</a>
         <a href="/signed-copies/">Signed Copies</a>
 
-      </div>
-
-    </div>
-
-  </nav>
-
-
-  <!-- HERO -->
-
-  <header class="hero">
-
-    <div class="hero-inner">
-
-      <img
-        class="logo"
-        src="../ChatGPT Image May 24, 2026, 08_21_13 PM.png"
-        alt="Amazing Arya's Adventures"
-      >
-
-      <h1>
-        Amazing Arya's Adventures
-      </h1>
-
-      <p>
-        Big adventures for curious young readers.
-        Join Arya as she explores new places, discovers history,
-        learns new skills, tries new foods and reaches all the way to the stars.
-      </p>
+      </nav>
 
     </div>
 
   </header>
 
 
-  <!-- TRAILER -->
+  <section class="page-masthead">
 
-  <section class="trailer-section">
+    <div class="page-masthead-inner">
 
-    <div class="section-inner">
-
-      <div class="eyebrow">
-        Official Book Trailer
-      </div>
-
-      <h2>
-        Meet Amazing Arya
-      </h2>
-
-      <p class="intro" style="margin:auto;">
-        From the ice rink to Thailand, Mars, history and the kitchen,
-        every adventure begins with curiosity.
-      </p>
-
-      <div class="trailer-wrap">
-
-        <video
-          controls
-          playsinline
-          preload="metadata"
-          aria-label="Amazing Arya's Adventures official book trailer"
-        >
-
-          <source
-            src="../Amazing_Arya_web-1.mp4"
-            type="video/mp4"
-          >
-
-          Your browser does not support HTML5 video.
-
-        </video>
-
-      </div>
-
-      <div class="trailer-caption">
-        Amazing Arya's Adventures — Official Trailer
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- BOOKS -->
-
-  <section>
-
-    <div class="section-inner">
-
-      <div class="eyebrow">
-        The Adventures
-      </div>
-
-      <h2>
-        Explore With Arya
-      </h2>
-
-      <p class="intro">
-        Each Amazing Arya story combines imagination with discovery,
-        encouraging children to ask questions, try new things,
-        explore the world and learn through adventure.
-      </p>
-
-
-      <div class="book-grid">
-
-
-        <!-- HOCKEY -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../Screenshot_20260526_195933_Amazon Shopping.jpg"
-              alt="Amazing Arya's Hockey Adventure cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Amazing Arya's Hockey Adventure
-            </h3>
-
-            <p>
-              Arya steps onto the ice and discovers that learning hockey
-              takes courage, practice, teamwork and the willingness to
-              keep trying after every fall.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0H2Z29Q5M"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- THAILAND -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../file_00000000b2dc71fd951a7d7e0437069f.png"
-              alt="Amazing Arya's Thailand Adventure cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Amazing Arya's Thailand Adventure
-            </h3>
-
-            <p>
-              Arya travels across Thailand, experiencing new foods,
-              traditions, places and people while discovering that
-              being brave often begins with simply trying something new.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0HG7L154W"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- MAGIC FOREST -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../file_00000000572c71f5958f1b4a15e6808e.png"
-              alt="Princess Arya's Magic Forest cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Princess Arya's Magic Forest
-            </h3>
-
-            <p>
-              In a magical forest filled with flowers, bees and unexpected
-              wonders, Arya learns about kindness, gratitude and the
-              important connections that keep nature thriving.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0HG5VSBF6"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- MARS -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../Screenshot_20260831_123524_Amazon Shopping.jpg"
-              alt="Amazing Arya's Mars Adventure cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Amazing Arya's Mars Adventure
-            </h3>
-
-            <p>
-              Arya leaves Earth behind for an extraordinary journey to Mars,
-              discovering how astronauts live and work in space while learning
-              about exploration, science and the challenges of another world.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0HG5QPK78"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- TIME TRAVEL -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../file_00000000e534820c94188b9647c5ba90.png"
-              alt="Amazing Arya's Time Travel Adventure cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Amazing Arya's Time Travel Adventure
-            </h3>
-
-            <p>
-              A mysterious museum door sends Arya traveling through history,
-              where she encounters remarkable people, inventions and ideas
-              that helped shape the world she knows today.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0HM2WY4XQ"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- CHEF -->
-
-        <article class="book-card">
-
-          <div class="book-image-wrap">
-
-            <img
-              src="../file_00000000c6f8822fada0dad847161981.png"
-              alt="Amazing Arya's Chef Adventure cover"
-            >
-
-          </div>
-
-          <div class="book-content">
-
-            <span class="status">
-              Available Now
-            </span>
-
-            <h3>
-              Amazing Arya's Chef Adventure
-            </h3>
-
-            <p>
-              Arya takes charge of the kitchen, learning that great food
-              requires preparation, teamwork, patience and the confidence
-              to try again when something does not go according to plan.
-            </p>
-
-            <a
-              class="amazon-button"
-              href="https://www.amazon.com/dp/B0HM41VH2R"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy on Amazon
-            </a>
-
-          </div>
-
-        </article>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- THEMES -->
-
-  <section class="alternate">
-
-    <div class="section-inner">
-
-      <div class="eyebrow">
-        Learn Through Adventure
-      </div>
-
-      <h2>
-        Curiosity Leads Everywhere
-      </h2>
-
-      <p class="intro">
-        Amazing Arya's Adventures are built around the idea that learning
-        does not have to feel like a lesson. Sometimes it begins with
-        a question, a new experience, a mistake, or a very big adventure.
-      </p>
-
-
-      <div class="theme-grid">
-
-        <div class="theme-card">
-
-          <strong>Explore</strong>
-
-          <span>
-            New places, cultures, history and worlds.
-          </span>
-
-        </div>
-
-
-        <div class="theme-card">
-
-          <strong>Discover</strong>
-
-          <span>
-            Science, nature, food and everyday wonders.
-          </span>
-
-        </div>
-
-
-        <div class="theme-card">
-
-          <strong>Be Brave</strong>
-
-          <span>
-            Try unfamiliar things and keep going when something is difficult.
-          </span>
-
-        </div>
-
-
-        <div class="theme-card">
-
-          <strong>Be Curious</strong>
-
-          <span>
-            Ask questions and never stop wondering what comes next.
-          </span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- AUTHORS -->
-
-  <section>
-
-    <div class="section-inner">
-
-      <div class="eyebrow">
-        The Authors
-      </div>
-
-      <h2>
-        Eric &amp; Arya Erter
-      </h2>
-
-
-      <div class="authors-layout">
+      <div class="masthead-logo">
 
         <img
-          src="../20260418_163658.jpg"
-          alt="Eric and Arya Erter"
-        >
+          src="../FB_IMG_1776374972363.jpg"
+          alt="Sinister Books"
+        />
 
+      </div>
 
-        <div class="authors-text">
+      <div class="masthead-copy">
 
-          <p>
-            Eric and Arya Erter are a father-and-daughter writing team
-            who bring the fictional Arya to life through adventures
-            inspired by both real experiences and imagination.
-          </p>
+        <h1>READERS</h1>
 
-          <p>
-            Together they created Amazing Arya's Adventures to explore
-            the world through curiosity, humor, discovery and a little magic.
-          </p>
-
-          <p>
-            Arya loves reading, writing and art as well as ice hockey,
-            figure skating, taekwondo and gymnastics. She also enjoys
-            Roblox and Minecraft, and her favorite movie is
-            <em>Coraline</em>.
-          </p>
-
-        </div>
+        <p>
+          Connect with the authors, ask a question, and learn about speaking
+          appearances and events.
+        </p>
 
       </div>
 
     </div>
 
   </section>
+
+
+  <main>
+
+    <!-- SPEAKING & APPEARANCES -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <h2>
+          Speaking &amp; Appearances
+        </h2>
+
+        <p>
+          Eric Erter is available for conversations about writing, creativity,
+          storytelling, publishing, and the role new tools can play in the
+          creative process.
+        </p>
+
+      </div>
+
+
+      <article class="appearance-card">
+
+        <div class="appearance-copy">
+
+          <h3>
+            Texas Wesleyan University
+          </h3>
+
+          <p>
+            Eric spoke with undergraduate education students at Texas Wesleyan
+            University about writing, creativity, storytelling, and his path
+            from early creative work to publishing through Sinister Books.
+          </p>
+
+          <p>
+            The appearance was hosted through the School of Education with
+            Dr. Elsa Anderson and Panya Chaibulom.
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <div class="appearance-photo">
+
+            <img
+              src="../texas-wesleyan-speaking.jpg"
+              alt="Eric Erter speaking with students at Texas Wesleyan University"
+            />
+
+          </div>
+
+          <div class="caption">
+            Speaking with undergraduate education students at Texas Wesleyan University.
+          </div>
+
+        </div>
+
+
+        <div>
+
+          <div class="appearance-photo">
+
+            <img
+              src="../texas-wesleyan-professor.jpg"
+              alt="Eric Erter at Texas Wesleyan University"
+            />
+
+          </div>
+
+          <div class="caption">
+            Eric Erter with Dr. Elsa Anderson at Texas Wesleyan University.
+          </div>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <div class="divider"></div>
+
+
+    <!-- CONTACT FORMS -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <h2>
+          Connect With Sinister Books
+        </h2>
+
+        <p>
+          Have a question for the authors or want to discuss a speaking
+          appearance? Send a message below.
+        </p>
+
+      </div>
+
+
+      <div class="forms-grid">
+
+        <!-- ASK THE AUTHORS -->
+
+        <article class="form-card">
+
+          <h3>
+            Ask the Authors
+          </h3>
+
+          <p>
+            Ask Eric or Arya about the books, writing, characters, stories,
+            or the creative process.
+          </p>
+
+          <form
+            action="https://formspree.io/f/xaewvokd"
+            method="POST"
+          >
+
+            <label for="reader-name">
+              Name
+            </label>
+
+            <input
+              id="reader-name"
+              type="text"
+              name="name"
+              required
+            />
+
+
+            <label for="reader-email">
+              Email
+            </label>
+
+            <input
+              id="reader-email"
+              type="email"
+              name="email"
+              required
+            />
+
+
+            <label for="reader-question">
+              Question
+            </label>
+
+            <textarea
+              id="reader-question"
+              name="message"
+              required
+            ></textarea>
+
+
+            <button
+              class="button primary"
+              type="submit"
+            >
+              Send Question
+            </button>
+
+          </form>
+
+        </article>
+
+
+        <!-- APPEARANCE REQUEST -->
+
+        <article class="form-card">
+
+          <h3>
+            Speaking &amp; Appearance Requests
+          </h3>
+
+          <p>
+            For schools, classrooms, book groups, libraries, events, podcasts,
+            or other appearance inquiries.
+          </p>
+
+          <form
+            action="https://formspree.io/f/mppabdnv"
+            method="POST"
+          >
+
+            <label for="appearance-name">
+              Name
+            </label>
+
+            <input
+              id="appearance-name"
+              type="text"
+              name="name"
+              required
+            />
+
+
+            <label for="appearance-email">
+              Email
+            </label>
+
+            <input
+              id="appearance-email"
+              type="email"
+              name="email"
+              required
+            />
+
+
+            <label for="appearance-organization">
+              Organization or Event
+            </label>
+
+            <input
+              id="appearance-organization"
+              type="text"
+              name="organization"
+            />
+
+
+            <label for="appearance-message">
+              Tell us about the request
+            </label>
+
+            <textarea
+              id="appearance-message"
+              name="message"
+              required
+            ></textarea>
+
+
+            <button
+              class="button primary"
+              type="submit"
+            >
+              Send Request
+            </button>
+
+          </form>
+
+        </article>
+
+      </div>
+
+
+      <article class="signed-card">
+
+        <h3>
+          Looking for a Signed Copy?
+        </h3>
+
+        <p>
+          Signed and personalized editions are available directly from
+          Sinister Books, including Amazing Arya Adventures signed by Eric
+          and Arya.
+        </p>
+
+        <a
+          class="button primary"
+          href="/signed-copies/"
+        >
+          Order a Signed Copy
+        </a>
+
+      </article>
+
+    </section>
+
+  </main>
 
 
   <footer>
@@ -955,19 +744,12 @@
 
 
   <script>
-
     function toggleMenu() {
-
       document
         .getElementById("navLinks")
-        .classList
-        .toggle("open");
-
+        .classList.toggle("show");
     }
-
   </script>
 
-
 </body>
-
 </html>
